@@ -1,4 +1,43 @@
 {
   "schema_version": 1,
-  "artifacts": []
+  "import_commit": "0fdb440e0c6e3c7137617aeef7df8e364d6d291c",
+  "artifacts": [
+    {
+      "evidence_id": "DOC-01",
+      "kind": "user_uploaded_investigation_document",
+      "path": "originals/01-INVESTIGATIVE-DOSSIER.md",
+      "bytes": 49674,
+      "sha256": "1d726e348444d3fe7fe75e305803bbd141196566f8911d24af3aef6fb43215c7",
+      "git_blob_sha": "360437955f0d8e4f8b655038f1433359523e7362",
+      "source_commit": "0fdb440e0c6e3c7137617aeef7df8e364d6d291c",
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md",
+      "preservation_status": "repository_bytes_verified",
+      "independent_gist_comparison": "not_performed"
+    },
+    {
+      "evidence_id": "DOC-02",
+      "kind": "user_uploaded_investigation_document",
+      "path": "originals/02-FORENSIC-QUESTIONS.md",
+      "bytes": 16842,
+      "sha256": "af5c691c430fbb10bfd3176fd34a3ff1a4546555f254e8e68a09c253b89c8d62",
+      "git_blob_sha": "4ab10716bc0bf84e3b458b1da5c7fc4a56d69e10",
+      "source_commit": "0fdb440e0c6e3c7137617aeef7df8e364d6d291c",
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md",
+      "preservation_status": "repository_bytes_verified",
+      "independent_gist_comparison": "not_performed"
+    },
+    {
+      "evidence_id": "DOC-03",
+      "kind": "user_uploaded_investigation_document",
+      "path": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "bytes": 40152,
+      "sha256": "1cdec6f824ff53ef154a48e1c965ed5654a3f0990b9d4c2ff2ad13472b703c3f",
+      "git_blob_sha": "7404f5f2c7a8f24a155f9125154b061958bd9172",
+      "source_commit": "0fdb440e0c6e3c7137617aeef7df8e364d6d291c",
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "preservation_status": "repository_bytes_verified",
+      "independent_gist_comparison": "not_performed"
+    }
+  ],
+  "external_source_captures": []
 }

@@ -1,29 +1,36 @@
 # Weidmann investigation
 
-Public-source research concerning Philipp Emanuel Weidmann's professional chronology, reported threats, and the circumstances of his death.
+Public-source investigation of Philipp Emanuel Weidmann's professional chronology, reported threats, and circumstances of death.
 
-**Status:** Preliminary; source migration pending.
+**Status:** Preliminary; original documents imported and indexed. No finding of responsibility is established.
 
 ## Start here
 
-The [original published Gist](https://gist.github.com/SamuelJacksonGrim/55dcbb2156c94945a4b103f32ebb85ef) remains the source of record until the three documents are imported and verified.
+- [Investigative dossier](originals/01-INVESTIGATIVE-DOSSIER.md)
+- [Forensic questions](originals/02-FORENSIC-QUESTIONS.md)
+- [Professional chronology](originals/03-PROFESSIONAL-CHRONOLOGY.md)
+- [Original Gist publication](https://gist.github.com/SamuelJacksonGrim/55dcbb2156c94945a4b103f32ebb85ef)
 
-## Repository index
+## Working index
 
-| Area | Purpose |
+| Area | Contents |
 | --- | --- |
-| `originals/` | Unmodified copies of the published dossier, forensic questions and professional chronology |
-| `evidence/` | Public source records, categorized by provenance |
-| `repositories/` | Public technical history and repository reference records |
-| `analysis/` | Linked chronology, reporting comparisons and hypothesis assessment |
-| `investigation/` | Question register and research log |
-| `verification/` | Source register, artifact manifest, checksums and retrieval log |
-| `scripts/` | Local validation and reporting utilities |
+| [Analysis](analysis/README.md) | [Timeline](analysis/chronology.md), [hypotheses](analysis/hypothesis-matrix.md), [reporting comparisons](analysis/reporting-discrepancies.md) |
+| [Investigation](investigation/README.md) | [149 numbered questions](investigation/question-index.md), [research log](investigation/research-log.md) |
+| [Evidence](evidence/README.md) | 57 distinct URL references categorized by subject |
+| [Technical repositories](repositories/README.md) | Heretic, Lophius, additional repository references |
+| [Verification](verification/README.md) | Source index, original document hashes, provenance records |
+| [Scripts](scripts/README.md) | Integrity, register validation, status reporting |
+
+## Current question status
+
+- Open: 139
+- Partially established: 1
+- Unknown: 3
+- Partial: 6
 
 ## Evidence standards
 
-Record source IDs, publication dates, retrieval dates, URLs and evidence classifications. Distinguish original statements, reported claims, and analysis. Track missing records without assuming what they contain. Hash actual preserved artifacts only. Do not publish private addresses, personal contact details, or unverified accusations. Requests for restricted records should proceed through authorized channels.
+The three original files are preserved unchanged. Working indexes retain their identifiers, dates and source references; they are not independent verification of the underlying claims. External source captures and official records remain outstanding. Use public professional information only; do not publish private addresses, contact details, or unverified accusations. Restricted records should be handled by authorized investigators.
 
-## Migration
-
-The original Gist documents have not yet been copied into this repository. Directory indexes and empty registers are infrastructure, not collected evidence.
+[Changelog](CHANGELOG.md)

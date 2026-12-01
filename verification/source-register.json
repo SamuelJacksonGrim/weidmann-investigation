@@ -1,0 +1,1369 @@
+{
+  "schema_version": 1,
+  "source_document_commit": "0fdb440e0c6e3c7137617aeef7df8e364d6d291c",
+  "notice": "References transcribed from uploaded investigation documents; external sources not independently rechecked or captured in this migration. URL records are not evidence artifacts.",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "Developer Profile",
+      "url": "https://github.com/p-e-w",
+      "category": "repository-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 572,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L572"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1057,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1057"
+        },
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 68,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L68"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "S02",
+      "title": "Heretic",
+      "url": "https://github.com/p-e-w/heretic",
+      "category": "repository-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 173,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L173"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1063,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1063"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "S03",
+      "title": "Meta Legal Notice Announcement",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1tjmvx6/heretic_has_been_served_a_legal_notice_by_meta_inc/",
+      "category": "legal-correspondence",
+      "aliases": [
+        "PCH-03"
+      ],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 264,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L264"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1069,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1069"
+        },
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 292,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L292"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "S04",
+      "title": "Resilient Infrastructure Discussion",
+      "url": "https://github.com/p-e-w/heretic/discussions/330",
+      "category": "primary-statements",
+      "aliases": [
+        "PCH-04",
+        "PCH-08"
+      ],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 321,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L321"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 374,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L374"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1078,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1078"
+        },
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 352,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L352"
+        },
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 536,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L536"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "S05",
+      "title": "July Announcement",
+      "url": "https://github.com/p-e-w/heretic/issues/401",
+      "category": "primary-statements",
+      "aliases": [
+        "PCH-16"
+      ],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 385,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L385"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1087,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1087"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1582,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1582"
+        },
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 951,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L951"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "S06",
+      "title": "Lophius",
+      "url": "https://github.com/p-e-w/lophius",
+      "category": "repository-records",
+      "aliases": [
+        "PCH-17"
+      ],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 224,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L224"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 648,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L648"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1096,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1096"
+        },
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 1018,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1018"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "S07",
+      "title": "Heretic Release History",
+      "url": "https://github.com/p-e-w/heretic/releases",
+      "category": "repository-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 601,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L601"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1102,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1102"
+        },
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 1049,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1049"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "S08",
+      "title": "Heretic Commit History",
+      "url": "https://github.com/p-e-w/heretic/commits",
+      "category": "repository-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 605,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L605"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1108,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1108"
+        },
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 1053,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1053"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "S09",
+      "title": "WIRED Interview",
+      "url": "https://www.wired.com/story/tear-down-those-guardrails-meet-the-renegades-freeing-chatbots-from-corporate-enslavers/",
+      "category": "interviews",
+      "aliases": [
+        "PCH-20"
+      ],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 290,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L290"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 450,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L450"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1114,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1114"
+        },
+        {
+          "document": "originals/02-FORENSIC-QUESTIONS.md",
+          "line": 277,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L277"
+        },
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 1071,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1071"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "S10",
+      "title": "November Farewell",
+      "url": "https://github.com/p-e-w/heretic/issues/601",
+      "category": "primary-statements",
+      "aliases": [
+        "PCH-21"
+      ],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 633,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L633"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1125,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1125"
+        },
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 1121,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1121"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "S11",
+      "title": "Final Heretic Commit",
+      "url": "https://github.com/p-e-w/heretic/commit/cd315cbceb0232755a1e4402ac42a5ffb10398e1",
+      "category": "repository-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 620,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L620"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1134,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1134"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "S12",
+      "title": "Research Coauthor Eulogy",
+      "url": "https://gist.github.com/Hellisotherpeople/b6554c0e03c7bb9ab9b0829b9062ff09",
+      "category": "collaborator-testimony",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 514,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L514"
+        },
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1142,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1142"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "N01",
+      "title": "The Hawk / IANS",
+      "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal",
+      "category": "news-coverage",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1155,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1155"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "N02",
+      "title": "India Today",
+      "url": "https://www.indiatoday.in/cities/bhopal/story/bhopal-german-it-engineer-death-marital-dispute-police-probe-3050605-2026-11-30",
+      "category": "news-coverage",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1161,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1161"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "N03",
+      "title": "Free Press Journal",
+      "url": "https://www.freepressjournal.in/amp/bhopal/41-year-old-german-it-engineer-found-dead-inside-locked-room-in-bhopal-police-probe-circumstances-and-possible-marital-discord",
+      "category": "news-coverage",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1167,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1167"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "N04",
+      "title": "Times of India",
+      "url": "https://timesofindia.indiatimes.com/city/bhopal/41-year-old-german-techie-found-dead-with-throat-slit-in-bhopal/articleshow/136312326.cms",
+      "category": "news-coverage",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1173,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1173"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "N05",
+      "title": "Daily Pioneer",
+      "url": "https://dailypioneer.com/amp/story/india/german-it-engineer-found-dead-in-locked-bhopal-room-suspects-marital-discord",
+      "category": "news-coverage",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1179,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1179"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "N06",
+      "title": "ThePrint / PTI",
+      "url": "https://theprint.in/india/german-it-engineer-found-dead-with-throat-slit-at-bhopal-home-police-suspect-suicide/3114070/",
+      "category": "news-coverage",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1185,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1185"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "N07",
+      "title": "Indian Express",
+      "url": "https://indianexpress.com/article/india/german-ai-researcher-philipp-emanuel-weidmann-heretic-founder-found-dead-github-post-10986683/",
+      "category": "news-coverage",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1191,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1191"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "N08",
+      "title": "Hindustan Times",
+      "url": "https://www.hindustantimes.com/india-news/german-it-engineer-found-dead-at-bhopal-home-suicide-suspected-101796113942894-amp.html",
+      "category": "news-coverage",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 1197,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1197"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-001",
+      "title": "https://github.com/oobabooga/text-generation-webui",
+      "url": "https://github.com/oobabooga/text-generation-webui",
+      "category": "repository-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 209,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L209"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-002",
+      "title": "https://codeberg.org/p-e-w/heretic",
+      "url": "https://codeberg.org/p-e-w/heretic",
+      "category": "infrastructure-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 370,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L370"
+        },
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 92,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L92"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-003",
+      "title": "https://vault.fbi.gov/cointel-pro",
+      "url": "https://vault.fbi.gov/cointel-pro",
+      "category": "historical-precedents",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 870,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L870"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-004",
+      "title": "https://www.justice.gov/",
+      "url": "https://www.justice.gov/",
+      "category": "historical-precedents",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/01-INVESTIGATIVE-DOSSIER.md",
+          "line": 882,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L882"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-005",
+      "title": "https://gist.github.com/SamuelJacksonGrim/55dcbb2156c94945a4b103f32ebb85ef",
+      "url": "https://gist.github.com/SamuelJacksonGrim/55dcbb2156c94945a4b103f32ebb85ef",
+      "category": "publication",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/02-FORENSIC-QUESTIONS.md",
+          "line": 9,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L9"
+        },
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 18,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L18"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-006",
+      "title": "https://dial112.mppolice.gov.in/about.php",
+      "url": "https://dial112.mppolice.gov.in/about.php",
+      "category": "police-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/02-FORENSIC-QUESTIONS.md",
+          "line": 73,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L73"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-007",
+      "title": "https://www.reddit.com/user/-p-e-w-/",
+      "url": "https://www.reddit.com/user/-p-e-w-/",
+      "category": "repository-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 72,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L72"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-008",
+      "title": "https://huggingface.co/p-e-w",
+      "url": "https://huggingface.co/p-e-w",
+      "category": "repository-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 76,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L76"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-009",
+      "title": "https://news.ycombinator.com/user?id=p-e-w",
+      "url": "https://news.ycombinator.com/user?id=p-e-w",
+      "category": "repository-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 80,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L80"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-010",
+      "title": "https://worldwidemann.com/",
+      "url": "https://worldwidemann.com/",
+      "category": "repository-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 84,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L84"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-011",
+      "title": "https://heretic-project.org/",
+      "url": "https://heretic-project.org/",
+      "category": "infrastructure-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 88,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L88"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-012",
+      "title": "https://matrix.to/#/#heretic:matrix.org",
+      "url": "https://matrix.to/#/#heretic:matrix.org",
+      "category": "infrastructure-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 96,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L96"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-013",
+      "title": "https://homeland.house.gov/2026/04/24/icymi-politico-house-lawmakers-get-a-chilling-demo-of-jailbroken-ai/",
+      "url": "https://homeland.house.gov/2026/04/24/icymi-politico-house-lawmakers-get-a-chilling-demo-of-jailbroken-ai/",
+      "category": "institutional-research",
+      "aliases": [
+        "PCH-01"
+      ],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 179,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L179"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-014",
+      "title": "https://alice.io/blog/okay-here-is-how-to-build-a-bomb-millions-download-dangerous-llms",
+      "url": "https://alice.io/blog/okay-here-is-how-to-build-a-bomb-millions-download-dangerous-llms",
+      "category": "institutional-research",
+      "aliases": [
+        "PCH-02"
+      ],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 221,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L221"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-015",
+      "title": "https://www.ft.com/content/5630ed79-a263-41ed-9a1a-321617ae310e",
+      "url": "https://www.ft.com/content/5630ed79-a263-41ed-9a1a-321617ae310e",
+      "category": "interviews",
+      "aliases": [
+        "PCH-05"
+      ],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 415,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L415"
+        },
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 580,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L580"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-016",
+      "title": "https://www.irishtimes.com/business/2026/05/25/ai-guardrails-stripped-from-meta-and-google-models-in-minutes/",
+      "url": "https://www.irishtimes.com/business/2026/05/25/ai-guardrails-stripped-from-meta-and-google-models-in-minutes/",
+      "category": "interviews",
+      "aliases": [
+        "PCH-06"
+      ],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 419,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L419"
+        },
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 584,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L584"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-017",
+      "title": "https://www.reddit.com/r/LocalLLaMA/comments/1tna22m/the_financial_times_has_published_an_article/",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1tna22m/the_financial_times_has_published_an_article/",
+      "category": "primary-statements",
+      "aliases": [
+        "PCH-07"
+      ],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 450,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L450"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-018",
+      "title": "https://futurism.com/artificial-intelligence/tools-strip-ai-guardrails-in-minutes",
+      "url": "https://futurism.com/artificial-intelligence/tools-strip-ai-guardrails-in-minutes",
+      "category": "news-coverage",
+      "aliases": [
+        "PCH-09"
+      ],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 588,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L588"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-019",
+      "title": "https://tech.yahoo.com/ai/articles/tools-strip-ai-guardrails-minutes-151557888.html",
+      "url": "https://tech.yahoo.com/ai/articles/tools-strip-ai-guardrails-minutes-151557888.html",
+      "category": "news-coverage",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 592,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L592"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-020",
+      "title": "https://www.readthepeak.com/p/one-simple-trick-for-breaking-down-ai-guardrails",
+      "url": "https://www.readthepeak.com/p/one-simple-trick-for-breaking-down-ai-guardrails",
+      "category": "news-coverage",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 596,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L596"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-021",
+      "title": "https://gigazine.net/gsc_news/en/20260527-ai-safety-control-strip",
+      "url": "https://gigazine.net/gsc_news/en/20260527-ai-safety-control-strip",
+      "category": "news-coverage",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 600,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L600"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-022",
+      "title": "https://www.akerman.com/en/perspectives/open-weight-ai-models-safety-guardrails-can-be-removed-in-minutes-using-free-publicly-available-tools.html",
+      "url": "https://www.akerman.com/en/perspectives/open-weight-ai-models-safety-guardrails-can-be-removed-in-minutes-using-free-publicly-available-tools.html",
+      "category": "news-coverage",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 604,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L604"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-023",
+      "title": "https://homeland.house.gov/2026/05/28/media-advisory-subcommittee-chairman-ogles-announces-hearing-on-frontier-ai-agentic-ai-systems-and-the-future-of-cybersecurity/",
+      "url": "https://homeland.house.gov/2026/05/28/media-advisory-subcommittee-chairman-ogles-announces-hearing-on-frontier-ai-agentic-ai-systems-and-the-future-of-cybersecurity/",
+      "category": "institutional-research",
+      "aliases": [
+        "PCH-10"
+      ],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 634,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L634"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-024",
+      "title": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventId=119258",
+      "url": "https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventId=119258",
+      "category": "institutional-research",
+      "aliases": [
+        "PCH-12"
+      ],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 643,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L643"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-025",
+      "title": "https://homeland.house.gov/2026/06/04/subcommittee-chairman-ogles-opens-hearing-on-frontier-ai-models-the-future-of-cybersecurity/",
+      "url": "https://homeland.house.gov/2026/06/04/subcommittee-chairman-ogles-opens-hearing-on-frontier-ai-models-the-future-of-cybersecurity/",
+      "category": "institutional-research",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 647,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L647"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-026",
+      "title": "https://www.wuft.org/2026-05-31/these-ai-models-are-free-private-and-will-never-say-no",
+      "url": "https://www.wuft.org/2026-05-31/these-ai-models-are-free-private-and-will-never-say-no",
+      "category": "interviews",
+      "aliases": [
+        "PCH-11"
+      ],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 676,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L676"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-027",
+      "title": "https://www.wuwf.org/2026-05-31/these-ai-models-are-free-private-and-will-never-say-no",
+      "url": "https://www.wuwf.org/2026-05-31/these-ai-models-are-free-private-and-will-never-say-no",
+      "category": "interviews",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 680,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L680"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-028",
+      "title": "https://www.reddit.com/r/LocalLLaMA/comments/1u5lmge/introducing_the_heretic_grimoire_the/",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1u5lmge/introducing_the_heretic_grimoire_the/",
+      "category": "primary-statements",
+      "aliases": [
+        "PCH-13"
+      ],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 753,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L753"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-029",
+      "title": "https://arxiv.org/abs/2606.23375",
+      "url": "https://arxiv.org/abs/2606.23375",
+      "category": "repository-records",
+      "aliases": [
+        "PCH-14"
+      ],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 835,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L835"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-030",
+      "title": "https://www.reddit.com/r/LocalLLaMA/comments/1ueeund/the_swiss_federal_supreme_court_is_evaluating/",
+      "url": "https://www.reddit.com/r/LocalLLaMA/comments/1ueeund/the_swiss_federal_supreme_court_is_evaluating/",
+      "category": "primary-statements",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 862,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L862"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-031",
+      "title": "https://huggingface.co/blog/VINAY-UMRETHE/heretic-grimoire-2026",
+      "url": "https://huggingface.co/blog/VINAY-UMRETHE/heretic-grimoire-2026",
+      "category": "collaborator-testimony",
+      "aliases": [
+        "PCH-15"
+      ],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 896,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L896"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-032",
+      "title": "https://github.com/p-e-w/heretic/pull/191",
+      "url": "https://github.com/p-e-w/heretic/pull/191",
+      "category": "repository-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 913,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L913"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-033",
+      "title": "https://github.com/p-e-w/heretic/pull/303",
+      "url": "https://github.com/p-e-w/heretic/pull/303",
+      "category": "repository-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 917,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L917"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-034",
+      "title": "https://github.com/p-e-w/heretic/pull/326",
+      "url": "https://github.com/p-e-w/heretic/pull/326",
+      "category": "repository-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 921,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L921"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-035",
+      "title": "https://github.com/p-e-w/heretic/pull/352",
+      "url": "https://github.com/p-e-w/heretic/pull/352",
+      "category": "repository-records",
+      "aliases": [],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 925,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L925"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-036",
+      "title": "https://arxiv.org/abs/2608.22758",
+      "url": "https://arxiv.org/abs/2608.22758",
+      "category": "repository-records",
+      "aliases": [
+        "PCH-19"
+      ],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 1033,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1033"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    },
+    {
+      "id": "URL-037",
+      "title": "https://arxiv.org/abs/2608.22761",
+      "url": "https://arxiv.org/abs/2608.22761",
+      "category": "repository-records",
+      "aliases": [
+        "PCH-18"
+      ],
+      "references": [
+        {
+          "document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+          "line": 1037,
+          "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1037"
+        }
+      ],
+      "capture_status": "not_captured",
+      "review_status": "listed_in_originals_not_rechecked"
+    }
+  ],
+  "professional_source_register": [
+    {
+      "id": "PCH-01",
+      "title": "Congressional briefing account",
+      "date_as_reported": "April 24",
+      "review_as_reported": "Yes",
+      "source_ids": [
+        "URL-013"
+      ],
+      "original_line": 1294,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1294",
+      "section": 4
+    },
+    {
+      "id": "PCH-02",
+      "title": "Alice research publication",
+      "date_as_reported": "Date outstanding",
+      "review_as_reported": "Yes",
+      "source_ids": [
+        "URL-014"
+      ],
+      "original_line": 1295,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1295",
+      "section": 5
+    },
+    {
+      "id": "PCH-03",
+      "title": "Meta notice announcement",
+      "date_as_reported": "May 21",
+      "review_as_reported": "Yes",
+      "source_ids": [
+        "S03"
+      ],
+      "original_line": 1296,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1296",
+      "section": 6
+    },
+    {
+      "id": "PCH-04",
+      "title": "GitHub infrastructure discussion",
+      "date_as_reported": "May 22",
+      "review_as_reported": "Yes",
+      "source_ids": [
+        "S04"
+      ],
+      "original_line": 1297,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1297",
+      "section": 7
+    },
+    {
+      "id": "PCH-05",
+      "title": "Financial Times article",
+      "date_as_reported": "May 25",
+      "review_as_reported": "Via indexed and syndicated copies",
+      "source_ids": [
+        "URL-015"
+      ],
+      "original_line": 1298,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1298",
+      "section": 8
+    },
+    {
+      "id": "PCH-06",
+      "title": "Irish Times republication",
+      "date_as_reported": "May 25",
+      "review_as_reported": "Yes",
+      "source_ids": [
+        "URL-016"
+      ],
+      "original_line": 1299,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1299",
+      "section": 8
+    },
+    {
+      "id": "PCH-07",
+      "title": "Weidmann's FT discussion",
+      "date_as_reported": "May 25",
+      "review_as_reported": "Yes",
+      "source_ids": [
+        "URL-017"
+      ],
+      "original_line": 1300,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1300",
+      "section": 9
+    },
+    {
+      "id": "PCH-08",
+      "title": "Matrix and distribution announcements",
+      "date_as_reported": "May 26",
+      "review_as_reported": "Yes",
+      "source_ids": [
+        "S04"
+      ],
+      "original_line": 1301,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1301",
+      "section": 10
+    },
+    {
+      "id": "PCH-09",
+      "title": "Subsequent mainstream coverage",
+      "date_as_reported": "May 26–27",
+      "review_as_reported": "Selected articles",
+      "source_ids": [
+        "URL-018"
+      ],
+      "original_line": 1302,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1302",
+      "section": 11
+    },
+    {
+      "id": "PCH-10",
+      "title": "Congressional hearing announcement",
+      "date_as_reported": "May 28",
+      "review_as_reported": "Yes",
+      "source_ids": [
+        "URL-023"
+      ],
+      "original_line": 1303,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1303",
+      "section": 12
+    },
+    {
+      "id": "PCH-11",
+      "title": "NPR interview",
+      "date_as_reported": "May 31",
+      "review_as_reported": "Yes",
+      "source_ids": [
+        "URL-026"
+      ],
+      "original_line": 1304,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1304",
+      "section": 13
+    },
+    {
+      "id": "PCH-12",
+      "title": "Congressional hearing records",
+      "date_as_reported": "June 4",
+      "review_as_reported": "Selected records",
+      "source_ids": [
+        "URL-024"
+      ],
+      "original_line": 1305,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1305",
+      "section": 12
+    },
+    {
+      "id": "PCH-13",
+      "title": "Grimoire announcement",
+      "date_as_reported": "June 14",
+      "review_as_reported": "Yes",
+      "source_ids": [
+        "URL-028"
+      ],
+      "original_line": 1306,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1306",
+      "section": 14
+    },
+    {
+      "id": "PCH-14",
+      "title": "Swiss judicial research",
+      "date_as_reported": "June 22–30",
+      "review_as_reported": "Abstract and metadata",
+      "source_ids": [
+        "URL-029"
+      ],
+      "original_line": 1307,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1307",
+      "section": 15
+    },
+    {
+      "id": "PCH-15",
+      "title": "Collaborator Grimoire documentation",
+      "date_as_reported": "June 30",
+      "review_as_reported": "Yes",
+      "source_ids": [
+        "URL-031"
+      ],
+      "original_line": 1308,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1308",
+      "section": 16
+    },
+    {
+      "id": "PCH-16",
+      "title": "July announcement",
+      "date_as_reported": "July 5",
+      "review_as_reported": "Yes",
+      "source_ids": [
+        "S05"
+      ],
+      "original_line": 1309,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1309",
+      "section": 17
+    },
+    {
+      "id": "PCH-17",
+      "title": "Lophius development history",
+      "date_as_reported": "July–August",
+      "review_as_reported": "Partial",
+      "source_ids": [
+        "S06"
+      ],
+      "original_line": 1310,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1310",
+      "section": 18
+    },
+    {
+      "id": "PCH-18",
+      "title": "DRY academic paper",
+      "date_as_reported": "August 24",
+      "review_as_reported": "Bibliographic record",
+      "source_ids": [
+        "URL-037"
+      ],
+      "original_line": 1311,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1311",
+      "section": 18
+    },
+    {
+      "id": "PCH-19",
+      "title": "XTC academic paper",
+      "date_as_reported": "August 24",
+      "review_as_reported": "Bibliographic record",
+      "source_ids": [
+        "URL-036"
+      ],
+      "original_line": 1312,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1312",
+      "section": 18
+    },
+    {
+      "id": "PCH-20",
+      "title": "WIRED interview",
+      "date_as_reported": "November 10",
+      "review_as_reported": "Yes",
+      "source_ids": [
+        "S09"
+      ],
+      "original_line": 1313,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1313",
+      "section": 19
+    },
+    {
+      "id": "PCH-21",
+      "title": "Farewell announcement",
+      "date_as_reported": "November 28",
+      "review_as_reported": "Yes",
+      "source_ids": [
+        "S10"
+      ],
+      "original_line": 1314,
+      "original_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1314",
+      "section": 20
+    }
+  ]
+}

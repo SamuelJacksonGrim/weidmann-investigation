@@ -1,5 +1,7 @@
-# screenshots
+# Screenshots
 
-Public-source captures with provenance; omit or redact sensitive personal details.
+Indexed source references from the uploaded documents. No external artifacts were captured during migration. A source link does not establish the underlying assertions.
 
-Status: awaiting source migration or collection.
+No source URLs assigned to this category yet.
+
+[Full source index](../../verification/source-index.md)

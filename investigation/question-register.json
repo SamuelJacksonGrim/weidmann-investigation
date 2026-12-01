@@ -1,5 +1,1503 @@
 {
   "schema_version": 1,
-  "status": "awaiting_original_document_import",
-  "questions": []
+  "source_commit": "0fdb440e0c6e3c7137617aeef7df8e364d6d291c",
+  "status": "imported",
+  "status_counts": {
+    "Open": 139,
+    "Partially established": 1,
+    "Unknown": 3,
+    "Partial": 6
+  },
+  "questions": [
+    {
+      "id": "ER-01",
+      "question": "When was the emergency call received?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 39,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L39",
+      "section": "2. INITIAL EMERGENCY RESPONSE",
+      "findings": []
+    },
+    {
+      "id": "ER-02",
+      "question": "How was the emergency initially classified?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 40,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L40",
+      "section": "2. INITIAL EMERGENCY RESPONSE",
+      "findings": []
+    },
+    {
+      "id": "ER-03",
+      "question": "What information did the caller provide?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 41,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L41",
+      "section": "2. INITIAL EMERGENCY RESPONSE",
+      "findings": []
+    },
+    {
+      "id": "ER-04",
+      "question": "When were responding officers dispatched?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 42,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L42",
+      "section": "2. INITIAL EMERGENCY RESPONSE",
+      "findings": []
+    },
+    {
+      "id": "ER-05",
+      "question": "When did officers arrive?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 43,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L43",
+      "section": "2. INITIAL EMERGENCY RESPONSE",
+      "findings": []
+    },
+    {
+      "id": "ER-06",
+      "question": "What observations were made before entry?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 44,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L44",
+      "section": "2. INITIAL EMERGENCY RESPONSE",
+      "findings": []
+    },
+    {
+      "id": "ER-07",
+      "question": "Was any attempt made to observe the room from outside?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 45,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L45",
+      "section": "2. INITIAL EMERGENCY RESPONSE",
+      "findings": []
+    },
+    {
+      "id": "ER-08",
+      "question": "What information justified forced entry?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 46,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L46",
+      "section": "2. INITIAL EMERGENCY RESPONSE",
+      "findings": []
+    },
+    {
+      "id": "ER-09",
+      "question": "When was the death formally confirmed?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 47,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L47",
+      "section": "2. INITIAL EMERGENCY RESPONSE",
+      "findings": []
+    },
+    {
+      "id": "ER-10",
+      "question": "When were forensic specialists notified?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 48,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L48",
+      "section": "2. INITIAL EMERGENCY RESPONSE",
+      "findings": []
+    },
+    {
+      "id": "ER-11",
+      "question": "Which emergency and investigative units responded?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 49,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L49",
+      "section": "2. INITIAL EMERGENCY RESPONSE",
+      "findings": []
+    },
+    {
+      "id": "BC-01",
+      "question": "Were responding officers issued body cameras?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 83,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L83",
+      "section": "3. BODY CAMERAS AND DIGITAL DOCUMENTATION",
+      "findings": []
+    },
+    {
+      "id": "BC-02",
+      "question": "Were cameras operational during the response?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 84,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L84",
+      "section": "3. BODY CAMERAS AND DIGITAL DOCUMENTATION",
+      "findings": []
+    },
+    {
+      "id": "BC-03",
+      "question": "What activation policies applied?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 85,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L85",
+      "section": "3. BODY CAMERAS AND DIGITAL DOCUMENTATION",
+      "findings": []
+    },
+    {
+      "id": "BC-04",
+      "question": "Was the arrival and initial entry recorded?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 86,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L86",
+      "section": "3. BODY CAMERAS AND DIGITAL DOCUMENTATION",
+      "findings": []
+    },
+    {
+      "id": "BC-05",
+      "question": "Were vehicle dashboard cameras operational?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 87,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L87",
+      "section": "3. BODY CAMERAS AND DIGITAL DOCUMENTATION",
+      "findings": []
+    },
+    {
+      "id": "BC-06",
+      "question": "What recording retention policies apply?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 88,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L88",
+      "section": "3. BODY CAMERAS AND DIGITAL DOCUMENTATION",
+      "findings": []
+    },
+    {
+      "id": "BC-07",
+      "question": "Have relevant recordings been preserved?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 89,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L89",
+      "section": "3. BODY CAMERAS AND DIGITAL DOCUMENTATION",
+      "findings": []
+    },
+    {
+      "id": "BC-08",
+      "question": "Are original recording metadata available?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 90,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L90",
+      "section": "3. BODY CAMERAS AND DIGITAL DOCUMENTATION",
+      "findings": []
+    },
+    {
+      "id": "BC-09",
+      "question": "Was the e-Sakshya digital evidence system used?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 91,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L91",
+      "section": "3. BODY CAMERAS AND DIGITAL DOCUMENTATION",
+      "findings": []
+    },
+    {
+      "id": "BC-10",
+      "question": "Are authenticated scene photographs or videos available?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 92,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L92",
+      "section": "3. BODY CAMERAS AND DIGITAL DOCUMENTATION",
+      "findings": []
+    },
+    {
+      "id": "BC-11",
+      "question": "Were any recordings interrupted or unavailable?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 93,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L93",
+      "section": "3. BODY CAMERAS AND DIGITAL DOCUMENTATION",
+      "findings": []
+    },
+    {
+      "id": "PA-01",
+      "question": "What type of locking mechanism was installed?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 116,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L116",
+      "section": "4. SCENE SECURITY AND PHYSICAL ACCESS",
+      "findings": []
+    },
+    {
+      "id": "PA-02",
+      "question": "Was the locking mechanism forensically examined?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 117,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L117",
+      "section": "4. SCENE SECURITY AND PHYSICAL ACCESS",
+      "findings": []
+    },
+    {
+      "id": "PA-03",
+      "question": "What establishes that the room was secured internally?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 118,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L118",
+      "section": "4. SCENE SECURITY AND PHYSICAL ACCESS",
+      "findings": []
+    },
+    {
+      "id": "PA-04",
+      "question": "Was the condition of the door documented before entry?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 119,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L119",
+      "section": "4. SCENE SECURITY AND PHYSICAL ACCESS",
+      "findings": []
+    },
+    {
+      "id": "PA-05",
+      "question": "Were all other access points examined?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 120,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L120",
+      "section": "4. SCENE SECURITY AND PHYSICAL ACCESS",
+      "findings": []
+    },
+    {
+      "id": "PA-06",
+      "question": "Did the room contain windows?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 121,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L121",
+      "section": "4. SCENE SECURITY AND PHYSICAL ACCESS",
+      "findings": []
+    },
+    {
+      "id": "PA-07",
+      "question": "Was the condition and security of those windows documented?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 122,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L122",
+      "section": "4. SCENE SECURITY AND PHYSICAL ACCESS",
+      "findings": []
+    },
+    {
+      "id": "PA-08",
+      "question": "Was a complete scene diagram prepared?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 123,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L123",
+      "section": "4. SCENE SECURITY AND PHYSICAL ACCESS",
+      "findings": []
+    },
+    {
+      "id": "PA-09",
+      "question": "Were observations from outside the room recorded?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 124,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L124",
+      "section": "4. SCENE SECURITY AND PHYSICAL ACCESS",
+      "findings": []
+    },
+    {
+      "id": "PA-10",
+      "question": "What evidence establishes occupancy of the room before discovery?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 125,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L125",
+      "section": "4. SCENE SECURITY AND PHYSICAL ACCESS",
+      "findings": []
+    },
+    {
+      "id": "PA-11",
+      "question": "Were relevant residence access records examined?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 126,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L126",
+      "section": "4. SCENE SECURITY AND PHYSICAL ACCESS",
+      "findings": []
+    },
+    {
+      "id": "PA-12",
+      "question": "Did investigators establish the security of the entire scene?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 127,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L127",
+      "section": "4. SCENE SECURITY AND PHYSICAL ACCESS",
+      "findings": []
+    },
+    {
+      "id": "SC-01",
+      "question": "What protective equipment was available to responders?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 151,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L151",
+      "section": "5. SCENE PRESERVATION AND CONTAMINATION",
+      "findings": []
+    },
+    {
+      "id": "SC-02",
+      "question": "Were gloves and appropriate protective equipment used?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 152,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L152",
+      "section": "5. SCENE PRESERVATION AND CONTAMINATION",
+      "findings": []
+    },
+    {
+      "id": "SC-03",
+      "question": "When was the scene formally secured?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 153,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L153",
+      "section": "5. SCENE PRESERVATION AND CONTAMINATION",
+      "findings": []
+    },
+    {
+      "id": "SC-04",
+      "question": "Was access restricted after discovery?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 154,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L154",
+      "section": "5. SCENE PRESERVATION AND CONTAMINATION",
+      "findings": []
+    },
+    {
+      "id": "SC-05",
+      "question": "Was a scene-access register maintained?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 155,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L155",
+      "section": "5. SCENE PRESERVATION AND CONTAMINATION",
+      "findings": []
+    },
+    {
+      "id": "SC-06",
+      "question": "Were emergency personnel's actions documented?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 156,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L156",
+      "section": "5. SCENE PRESERVATION AND CONTAMINATION",
+      "findings": []
+    },
+    {
+      "id": "SC-07",
+      "question": "Was any physical evidence disturbed during the response?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 157,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L157",
+      "section": "5. SCENE PRESERVATION AND CONTAMINATION",
+      "findings": []
+    },
+    {
+      "id": "SC-08",
+      "question": "Were potential contamination events documented?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 158,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L158",
+      "section": "5. SCENE PRESERVATION AND CONTAMINATION",
+      "findings": []
+    },
+    {
+      "id": "SC-09",
+      "question": "Was a specialist forensic unit dispatched?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 159,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L159",
+      "section": "5. SCENE PRESERVATION AND CONTAMINATION",
+      "findings": []
+    },
+    {
+      "id": "SC-10",
+      "question": "Were original scene conditions documented comprehensively?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 160,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L160",
+      "section": "5. SCENE PRESERVATION AND CONTAMINATION",
+      "findings": []
+    },
+    {
+      "id": "SC-11",
+      "question": "Was an uninterrupted chain of custody maintained?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 161,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L161",
+      "section": "5. SCENE PRESERVATION AND CONTAMINATION",
+      "findings": []
+    },
+    {
+      "id": "SC-12",
+      "question": "Were applicable investigative procedures followed?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 162,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L162",
+      "section": "5. SCENE PRESERVATION AND CONTAMINATION",
+      "findings": []
+    },
+    {
+      "id": "PE-01",
+      "question": "Was ownership of the recovered equipment established?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 193,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L193",
+      "section": "6. PHYSICAL EVIDENCE AND EQUIPMENT PROVENANCE",
+      "findings": []
+    },
+    {
+      "id": "PE-02",
+      "question": "Was its purchase or possession history established?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 194,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L194",
+      "section": "6. PHYSICAL EVIDENCE AND EQUIPMENT PROVENANCE",
+      "findings": []
+    },
+    {
+      "id": "PE-03",
+      "question": "Was its condition documented upon recovery?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 195,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L195",
+      "section": "6. PHYSICAL EVIDENCE AND EQUIPMENT PROVENANCE",
+      "findings": []
+    },
+    {
+      "id": "PE-04",
+      "question": "Was the equipment examined by forensic specialists?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 196,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L196",
+      "section": "6. PHYSICAL EVIDENCE AND EQUIPMENT PROVENANCE",
+      "findings": []
+    },
+    {
+      "id": "PE-05",
+      "question": "Were relevant fingerprint examinations conducted?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 197,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L197",
+      "section": "6. PHYSICAL EVIDENCE AND EQUIPMENT PROVENANCE",
+      "findings": []
+    },
+    {
+      "id": "PE-06",
+      "question": "Were relevant biological examinations conducted?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 198,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L198",
+      "section": "6. PHYSICAL EVIDENCE AND EQUIPMENT PROVENANCE",
+      "findings": []
+    },
+    {
+      "id": "PE-07",
+      "question": "Were laboratory findings independently documented?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 199,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L199",
+      "section": "6. PHYSICAL EVIDENCE AND EQUIPMENT PROVENANCE",
+      "findings": []
+    },
+    {
+      "id": "PE-08",
+      "question": "Was all relevant physical evidence preserved?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 200,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L200",
+      "section": "6. PHYSICAL EVIDENCE AND EQUIPMENT PROVENANCE",
+      "findings": []
+    },
+    {
+      "id": "PE-09",
+      "question": "Were laboratory findings reconciled with scene observations?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 201,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L201",
+      "section": "6. PHYSICAL EVIDENCE AND EQUIPMENT PROVENANCE",
+      "findings": []
+    },
+    {
+      "id": "PE-10",
+      "question": "Was the evidence subjected to independent review?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 202,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L202",
+      "section": "6. PHYSICAL EVIDENCE AND EQUIPMENT PROVENANCE",
+      "findings": []
+    },
+    {
+      "id": "FR-01",
+      "question": "Was a comprehensive scene reconstruction performed?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 214,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L214",
+      "section": "7. FORENSIC RECONSTRUCTION",
+      "findings": []
+    },
+    {
+      "id": "FR-02",
+      "question": "Was professional bloodstain pattern analysis conducted?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 215,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L215",
+      "section": "7. FORENSIC RECONSTRUCTION",
+      "findings": []
+    },
+    {
+      "id": "FR-03",
+      "question": "Were sufficient photographs and measurements collected?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 216,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L216",
+      "section": "7. FORENSIC RECONSTRUCTION",
+      "findings": []
+    },
+    {
+      "id": "FR-04",
+      "question": "Were the limitations of reconstruction documented?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 217,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L217",
+      "section": "7. FORENSIC RECONSTRUCTION",
+      "findings": []
+    },
+    {
+      "id": "FR-05",
+      "question": "Were alternative explanations formally evaluated?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 218,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L218",
+      "section": "7. FORENSIC RECONSTRUCTION",
+      "findings": []
+    },
+    {
+      "id": "FR-06",
+      "question": "Do medical findings agree with scene findings?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 219,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L219",
+      "section": "7. FORENSIC RECONSTRUCTION",
+      "findings": []
+    },
+    {
+      "id": "FR-07",
+      "question": "Were unexplained physical findings identified?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 220,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L220",
+      "section": "7. FORENSIC RECONSTRUCTION",
+      "findings": []
+    },
+    {
+      "id": "FR-08",
+      "question": "Were conclusions independently reviewed?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 221,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L221",
+      "section": "7. FORENSIC RECONSTRUCTION",
+      "findings": []
+    },
+    {
+      "id": "FR-09",
+      "question": "What forensic findings support the preliminary determination?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 222,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L222",
+      "section": "7. FORENSIC RECONSTRUCTION",
+      "findings": []
+    },
+    {
+      "id": "FR-10",
+      "question": "What findings, if any, exclude third-party involvement?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 223,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L223",
+      "section": "7. FORENSIC RECONSTRUCTION",
+      "findings": []
+    },
+    {
+      "id": "PM-01",
+      "question": "Has the complete post-mortem report been finalized?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 236,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L236",
+      "section": "8. POST-MORTEM AND OFFICIAL DETERMINATION",
+      "findings": []
+    },
+    {
+      "id": "PM-02",
+      "question": "What findings support the reported cause of death?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 237,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L237",
+      "section": "8. POST-MORTEM AND OFFICIAL DETERMINATION",
+      "findings": []
+    },
+    {
+      "id": "PM-03",
+      "question": "Has the manner of death been formally determined?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 238,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L238",
+      "section": "8. POST-MORTEM AND OFFICIAL DETERMINATION",
+      "findings": []
+    },
+    {
+      "id": "PM-04",
+      "question": "Were toxicological examinations conducted?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 239,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L239",
+      "section": "8. POST-MORTEM AND OFFICIAL DETERMINATION",
+      "findings": []
+    },
+    {
+      "id": "PM-05",
+      "question": "Were medical findings consistent with scene reconstruction?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 240,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L240",
+      "section": "8. POST-MORTEM AND OFFICIAL DETERMINATION",
+      "findings": []
+    },
+    {
+      "id": "PM-06",
+      "question": "Were alternative explanations considered?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 241,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L241",
+      "section": "8. POST-MORTEM AND OFFICIAL DETERMINATION",
+      "findings": []
+    },
+    {
+      "id": "PM-07",
+      "question": "Was an independent medical examination conducted?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 242,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L242",
+      "section": "8. POST-MORTEM AND OFFICIAL DETERMINATION",
+      "findings": []
+    },
+    {
+      "id": "PM-08",
+      "question": "What evidence remains pending laboratory examination?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 243,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L243",
+      "section": "8. POST-MORTEM AND OFFICIAL DETERMINATION",
+      "findings": []
+    },
+    {
+      "id": "PM-09",
+      "question": "Has the German Embassy received relevant findings?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 244,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L244",
+      "section": "8. POST-MORTEM AND OFFICIAL DETERMINATION",
+      "findings": []
+    },
+    {
+      "id": "PM-10",
+      "question": "Is the investigation still formally open?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 245,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L245",
+      "section": "8. POST-MORTEM AND OFFICIAL DETERMINATION",
+      "findings": []
+    },
+    {
+      "id": "SR-01",
+      "question": "Were relevant surveillance recordings identified?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 253,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L253",
+      "section": "9. SURVEILLANCE AND CONTEMPORANEOUS RECORDS",
+      "findings": []
+    },
+    {
+      "id": "SR-02",
+      "question": "Were available recordings preserved?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 254,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L254",
+      "section": "9. SURVEILLANCE AND CONTEMPORANEOUS RECORDS",
+      "findings": []
+    },
+    {
+      "id": "SR-03",
+      "question": "Were relevant witness statements collected?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 255,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L255",
+      "section": "9. SURVEILLANCE AND CONTEMPORANEOUS RECORDS",
+      "findings": []
+    },
+    {
+      "id": "SR-04",
+      "question": "Were witness accounts compared against recorded evidence?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 256,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L256",
+      "section": "9. SURVEILLANCE AND CONTEMPORANEOUS RECORDS",
+      "findings": []
+    },
+    {
+      "id": "SR-05",
+      "question": "Was a verified chronology of preceding events established?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 257,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L257",
+      "section": "9. SURVEILLANCE AND CONTEMPORANEOUS RECORDS",
+      "findings": []
+    },
+    {
+      "id": "SR-06",
+      "question": "Were relevant communications preserved by investigators?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 258,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L258",
+      "section": "9. SURVEILLANCE AND CONTEMPORANEOUS RECORDS",
+      "findings": []
+    },
+    {
+      "id": "SR-07",
+      "question": "Were inconsistencies between accounts resolved?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 259,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L259",
+      "section": "9. SURVEILLANCE AND CONTEMPORANEOUS RECORDS",
+      "findings": []
+    },
+    {
+      "id": "WT-01",
+      "question": "When did the work-related threats begin?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 281,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L281",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "WT-02",
+      "question": "What was their nature and severity?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 282,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L282",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "WT-03",
+      "question": "Who originated the threatening communications?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 283,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L283",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "WT-04",
+      "question": "Were original communications preserved?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 284,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L284",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "WT-05",
+      "question": "Were threats reported to police?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 285,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L285",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "WT-06",
+      "question": "Were collaborators informed of the threats?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 286,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L286",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "WT-07",
+      "question": "Did threats extend beyond online communications?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 287,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L287",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "WT-08",
+      "question": "Did the threats change in severity over time?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 288,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L288",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "WT-09",
+      "question": "Was his physical location known to those threatening him?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 289,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L289",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "WT-10",
+      "question": "Did threats affect his household or personal circumstances?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 290,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L290",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "WT-11",
+      "question": "Were investigators informed of the WIRED interview?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 291,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L291",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "WT-12",
+      "question": "Were relationships between threatening parties examined?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 292,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L292",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "WT-13",
+      "question": "Did the journalist retain relevant interview material?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 293,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L293",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "WT-14",
+      "question": "Were threats associated with particular professional disputes?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 294,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L294",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "WT-15",
+      "question": "What observable consequences resulted from the threats?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 295,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L295",
+      "section": "10. WORK-RELATED THREATS",
+      "findings": []
+    },
+    {
+      "id": "PC-01",
+      "question": "When did the reported marital difficulties begin?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 310,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L310",
+      "section": "11. PROFESSIONAL AND PERSONAL CIRCUMSTANCES",
+      "findings": []
+    },
+    {
+      "id": "PC-02",
+      "question": "Were professional disputes affecting household stability?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 311,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L311",
+      "section": "11. PROFESSIONAL AND PERSONAL CIRCUMSTANCES",
+      "findings": []
+    },
+    {
+      "id": "PC-03",
+      "question": "Were household members aware of the threats?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 312,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L312",
+      "section": "11. PROFESSIONAL AND PERSONAL CIRCUMSTANCES",
+      "findings": []
+    },
+    {
+      "id": "PC-04",
+      "question": "Were safety concerns communicated privately?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 313,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L313",
+      "section": "11. PROFESSIONAL AND PERSONAL CIRCUMSTANCES",
+      "findings": []
+    },
+    {
+      "id": "PC-05",
+      "question": "Did external pressures influence relationship decisions?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 314,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L314",
+      "section": "11. PROFESSIONAL AND PERSONAL CIRCUMSTANCES",
+      "findings": []
+    },
+    {
+      "id": "PC-06",
+      "question": "Did additional legal correspondence follow the May notice?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 315,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L315",
+      "section": "11. PROFESSIONAL AND PERSONAL CIRCUMSTANCES",
+      "findings": []
+    },
+    {
+      "id": "PC-07",
+      "question": "Were other institutional disputes documented?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 316,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L316",
+      "section": "11. PROFESSIONAL AND PERSONAL CIRCUMSTANCES",
+      "findings": []
+    },
+    {
+      "id": "PC-08",
+      "question": "Did collaborators observe changes in his circumstances?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 317,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L317",
+      "section": "11. PROFESSIONAL AND PERSONAL CIRCUMSTANCES",
+      "findings": []
+    },
+    {
+      "id": "PC-09",
+      "question": "What circumstances motivated his July announcement?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 318,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L318",
+      "section": "11. PROFESSIONAL AND PERSONAL CIRCUMSTANCES",
+      "findings": []
+    },
+    {
+      "id": "PC-10",
+      "question": "How did those circumstances develop through November?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 319,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L319",
+      "section": "11. PROFESSIONAL AND PERSONAL CIRCUMSTANCES",
+      "findings": []
+    },
+    {
+      "id": "PC-11",
+      "question": "Were investigators aware of his July announcement?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 320,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L320",
+      "section": "11. PROFESSIONAL AND PERSONAL CIRCUMSTANCES",
+      "findings": []
+    },
+    {
+      "id": "PC-12",
+      "question": "Were personal and professional circumstances examined together?",
+      "status": "Open",
+      "source_document": "originals/02-FORENSIC-QUESTIONS.md",
+      "source_line": 321,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L321",
+      "section": "11. PROFESSIONAL AND PERSONAL CIRCUMSTANCES",
+      "findings": []
+    },
+    {
+      "id": "AL-01",
+      "question": "When did Alice begin evaluating Heretic?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 268,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L268",
+      "section": "5. ALICE RESEARCH AND FINANCIAL TIMES INQUIRY",
+      "findings": []
+    },
+    {
+      "id": "AL-02",
+      "question": "When was its research completed?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 269,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L269",
+      "section": "5. ALICE RESEARCH AND FINANCIAL TIMES INQUIRY",
+      "findings": []
+    },
+    {
+      "id": "AL-03",
+      "question": "When were findings shared with FT?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 270,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L270",
+      "section": "5. ALICE RESEARCH AND FINANCIAL TIMES INQUIRY",
+      "findings": []
+    },
+    {
+      "id": "AL-04",
+      "question": "When did FT first contact Weidmann?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 271,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L271",
+      "section": "5. ALICE RESEARCH AND FINANCIAL TIMES INQUIRY",
+      "findings": []
+    },
+    {
+      "id": "AL-05",
+      "question": "When did FT contact Meta?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 272,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L272",
+      "section": "5. ALICE RESEARCH AND FINANCIAL TIMES INQUIRY",
+      "findings": []
+    },
+    {
+      "id": "AL-06",
+      "question": "When did FT contact Google and GitHub?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 273,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L273",
+      "section": "5. ALICE RESEARCH AND FINANCIAL TIMES INQUIRY",
+      "findings": []
+    },
+    {
+      "id": "AL-07",
+      "question": "Were other publications given the research?",
+      "status": "Partially established",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 274,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L274",
+      "section": "5. ALICE RESEARCH AND FINANCIAL TIMES INQUIRY",
+      "findings": []
+    },
+    {
+      "id": "AL-08",
+      "question": "Did related research inform any published policy discussions?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 275,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L275",
+      "section": "5. ALICE RESEARCH AND FINANCIAL TIMES INQUIRY",
+      "findings": []
+    },
+    {
+      "id": "NPR-01",
+      "question": "When was Weidmann interviewed?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 734,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L734",
+      "section": "13. MAY 31 — SEPARATE NPR INTERVIEW",
+      "findings": []
+    },
+    {
+      "id": "NPR-02",
+      "question": "Was the interview conducted before or after May 25?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 735,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L735",
+      "section": "13. MAY 31 — SEPARATE NPR INTERVIEW",
+      "findings": []
+    },
+    {
+      "id": "NPR-03",
+      "question": "Did he discuss threats during the interview?",
+      "status": "Unknown",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 736,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L736",
+      "section": "13. MAY 31 — SEPARATE NPR INTERVIEW",
+      "findings": []
+    },
+    {
+      "id": "NPR-04",
+      "question": "Did he discuss additional legal pressure?",
+      "status": "Unknown",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 737,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L737",
+      "section": "13. MAY 31 — SEPARATE NPR INTERVIEW",
+      "findings": []
+    },
+    {
+      "id": "NPR-05",
+      "question": "Were other professional consequences discussed?",
+      "status": "Unknown",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 738,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L738",
+      "section": "13. MAY 31 — SEPARATE NPR INTERVIEW",
+      "findings": []
+    },
+    {
+      "id": "NPR-06",
+      "question": "Is additional interview material publicly available?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 739,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L739",
+      "section": "13. MAY 31 — SEPARATE NPR INTERVIEW",
+      "findings": []
+    },
+    {
+      "id": "CH-01",
+      "question": "What is the earliest documented work-related threat?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1262,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1262",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-02",
+      "question": "When did Alice begin researching Heretic?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1263,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1263",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-03",
+      "question": "When did FT first approach Meta?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1264,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1264",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-04",
+      "question": "When was the original Meta notice received?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1265,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1265",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-05",
+      "question": "Was subsequent legal correspondence exchanged?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1266,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1266",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-06",
+      "question": "Were additional platform restrictions imposed?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1267,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1267",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-07",
+      "question": "What other press interviews occurred?",
+      "status": "Partial",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1268,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1268",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-08",
+      "question": "When was the NPR interview conducted?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1269,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1269",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-09",
+      "question": "When was the WIRED interview conducted?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1270,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1270",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-10",
+      "question": "Did Weidmann publicly describe threats before November?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1271,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1271",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-11",
+      "question": "What professional consequences followed increased media exposure?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1272,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1272",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-12",
+      "question": "Were financial consequences publicly documented?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1273,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1273",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-13",
+      "question": "Were employment consequences publicly documented?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1274,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1274",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-14",
+      "question": "What circumstances prompted the July announcement?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1275,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1275",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-15",
+      "question": "When did those circumstances first arise?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1276,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1276",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-16",
+      "question": "Was Lophius the additional project mentioned in July?",
+      "status": "Partial",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1277,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1277",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-17",
+      "question": "What prompted the earliest infrastructure resilience work?",
+      "status": "Partial",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1278,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1278",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-18",
+      "question": "Were additional project preservation measures implemented?",
+      "status": "Partial",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1279,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1279",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-19",
+      "question": "Did collaborators publicly discuss professional pressure?",
+      "status": "Partial",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1280,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1280",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-20",
+      "question": "Were original threat communications preserved?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1281,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1281",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-21",
+      "question": "Did professional threats have documented personal consequences?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1282,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1282",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-22",
+      "question": "Were investigators informed of the broader professional chronology?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1283,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1283",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-23",
+      "question": "Are original media interview records available through authorized channels?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1284,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1284",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-24",
+      "question": "Are earlier public statements preserved in independent archives?",
+      "status": "Partial",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1285,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1285",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    },
+    {
+      "id": "CH-25",
+      "question": "Were any public professional records subsequently amended or removed?",
+      "status": "Open",
+      "source_document": "originals/03-PROFESSIONAL-CHRONOLOGY.md",
+      "source_line": 1286,
+      "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1286",
+      "section": "23. PRIORITIZED PROFESSIONAL QUESTIONS",
+      "findings": []
+    }
+  ]
 }

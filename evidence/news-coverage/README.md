@@ -1,5 +1,21 @@
-# news coverage
+# News coverage
 
-News articles, publication dates, and underlying reporting lineage.
+Indexed source references from the uploaded documents. No external artifacts were captured during migration. A source link does not establish the underlying assertions.
 
-Status: awaiting source migration or collection.
+| ID | Source | URL | Original chronology IDs | Provenance |
+| --- | --- | --- | --- | --- |
+| N01 | The Hawk / IANS | [Source](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal) | — | [Original](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1155) |
+| N02 | India Today | [Source](https://www.indiatoday.in/cities/bhopal/story/bhopal-german-it-engineer-death-marital-dispute-police-probe-3050605-2026-11-30) | — | [Original](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1161) |
+| N03 | Free Press Journal | [Source](https://www.freepressjournal.in/amp/bhopal/41-year-old-german-it-engineer-found-dead-inside-locked-room-in-bhopal-police-probe-circumstances-and-possible-marital-discord) | — | [Original](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1167) |
+| N04 | Times of India | [Source](https://timesofindia.indiatimes.com/city/bhopal/41-year-old-german-techie-found-dead-with-throat-slit-in-bhopal/articleshow/136312326.cms) | — | [Original](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1173) |
+| N05 | Daily Pioneer | [Source](https://dailypioneer.com/amp/story/india/german-it-engineer-found-dead-in-locked-bhopal-room-suspects-marital-discord) | — | [Original](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1179) |
+| N06 | ThePrint / PTI | [Source](https://theprint.in/india/german-it-engineer-found-dead-with-throat-slit-at-bhopal-home-police-suspect-suicide/3114070/) | — | [Original](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1185) |
+| N07 | Indian Express | [Source](https://indianexpress.com/article/india/german-ai-researcher-philipp-emanuel-weidmann-heretic-founder-found-dead-github-post-10986683/) | — | [Original](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1191) |
+| N08 | Hindustan Times | [Source](https://www.hindustantimes.com/india-news/german-it-engineer-found-dead-at-bhopal-home-suicide-suspected-101796113942894-amp.html) | — | [Original](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1197) |
+| URL-018 | futurism.com | [Source](https://futurism.com/artificial-intelligence/tools-strip-ai-guardrails-in-minutes) | PCH-09 | [Original](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L588) |
+| URL-019 | tech.yahoo.com | [Source](https://tech.yahoo.com/ai/articles/tools-strip-ai-guardrails-minutes-151557888.html) | — | [Original](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L592) |
+| URL-020 | www.readthepeak.com | [Source](https://www.readthepeak.com/p/one-simple-trick-for-breaking-down-ai-guardrails) | — | [Original](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L596) |
+| URL-021 | gigazine.net | [Source](https://gigazine.net/gsc_news/en/20260527-ai-safety-control-strip) | — | [Original](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L600) |
+| URL-022 | www.akerman.com | [Source](https://www.akerman.com/en/perspectives/open-weight-ai-models-safety-guardrails-can-be-removed-in-minutes-using-free-publicly-available-tools.html) | — | [Original](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L604) |
+
+[Full source index](../../verification/source-index.md)
