@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_document_commit": "0fdb440e0c6e3c7137617aeef7df8e364d6d291c",
-  "notice": "References transcribed from uploaded investigation documents; external sources not independently rechecked or captured in this migration. URL records are not evidence artifacts.",
+  "notice": "References transcribed from uploaded investigation documents. capture_status records what the 2026-12-01/02 acquisition preserved; files are in the local preservation archive (see verification/external-captures.csv). A capture shows what a page said when retrieved, not that it is true.",
   "sources": [
     {
       "id": "S01",
@@ -26,7 +26,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L68"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page; GitHub profile + 38 repositories (API)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -47,7 +47,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1063"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page; full git history + all issues, PRs, discussions, edit histories (API)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -75,7 +75,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L292"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "Wayback copy 2026-05-21 (third party); browser text (Samuel's Chrome)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -114,7 +114,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L536"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page; discussion + all comments + edit history (API)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -147,7 +147,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L951"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page; issue + all comments + edit history (API); body never edited",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -180,7 +180,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1018"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page; full git history + issues, PRs (API)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -206,7 +206,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1049"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page; all releases + assets (API)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -232,7 +232,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1053"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page; full git history (bundle)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -270,7 +270,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1071"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -298,7 +298,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1121"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page; issue + edit history (API); body never edited",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -319,7 +319,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1134"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page; in the full git history (bundle)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -340,7 +340,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1142"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -356,7 +356,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1155"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "Wayback copy 2026-12-01 (third party)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -372,7 +372,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1161"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -388,7 +388,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1167"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -404,7 +404,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1173"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -420,7 +420,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1179"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -436,7 +436,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1185"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -452,7 +452,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1191"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -468,7 +468,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1197"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -484,7 +484,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L209"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -505,7 +505,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L92"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page; full git history of the Codeberg mirror (bundle)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -521,7 +521,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L870"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "Wayback copy 2026-11-19 (third party)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -537,7 +537,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L882"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -558,7 +558,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L18"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -574,7 +574,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L73"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -590,7 +590,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L72"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "not captured: Reddit serves scripts an empty page; a browser capture is still to do",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -606,7 +606,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L76"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page; 30 models + 1 dataset: cards, file lists, commit histories (API)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -622,7 +622,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L80"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page; HN user record (API); comments not fetched",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -638,7 +638,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L84"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -654,7 +654,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L88"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -670,7 +670,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L96"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page; link page only; room history needs a Matrix client",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -688,7 +688,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L179"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -706,7 +706,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L221"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -729,7 +729,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L580"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "not captured: paywall (live site refuses; Wayback holds only the subscribe page)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -752,7 +752,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L584"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -770,7 +770,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L450"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "Wayback copy 2026-07-18 (third party); browser text (Samuel's Chrome)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -788,7 +788,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L588"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -804,7 +804,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L592"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -820,7 +820,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L596"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -836,7 +836,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L600"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -852,7 +852,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L604"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -870,7 +870,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L634"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -888,7 +888,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L643"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -904,7 +904,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L647"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -922,7 +922,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L676"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -938,7 +938,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L680"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -956,7 +956,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L753"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "Wayback copy 2026-07-06 (third party); browser text (Samuel's Chrome)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -974,7 +974,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L835"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -990,7 +990,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L862"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "Wayback copy 2026-07-03 (third party); browser text (Samuel's Chrome)",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -1008,7 +1008,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L896"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -1024,7 +1024,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L913"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -1040,7 +1040,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L917"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -1056,7 +1056,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L921"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -1072,7 +1072,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L925"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -1090,7 +1090,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1033"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     },
     {
@@ -1108,7 +1108,7 @@
           "source_url": "https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/03-PROFESSIONAL-CHRONOLOGY.md#L1037"
         }
       ],
-      "capture_status": "not_captured",
+      "capture_status": "live page",
       "review_status": "listed_in_originals_not_rechecked"
     }
   ],

@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-02 — External source acquisition recorded
+
+- Filled capture status for all 57 register sources and the evidence category pages; added
+  verification/external-captures.csv (every captured file with SHA-256) and a retrieval-log entry.
+- Repository pages now record the preserved git history, GitHub records and evidence-copy hashes.
+- Added analysis/acquisition-2026-12-02: statements index, revision chronologies (#401, #601, #330), coverage reports,
+  new sources, his threads in other projects.
+- Originals and question registers unchanged.
 ## 2026-12-01 — Original document import and indexing
 
 - Preserved all three uploaded originals unchanged; hashed exact repository bytes.

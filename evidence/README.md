@@ -15,4 +15,8 @@ Source links organized by subject; source category is not a conclusion about rel
 - [Institutional research and policy records](institutional-research/README.md) — 5 URLs
 - [Original publication](publication/README.md) — 1 URLs
 
-Original external artifact capture is pending; the only hashed files are the three imported investigation documents.
+Each category page lists what the 2026-12-01/02 acquisition preserved for its sources: when it was retrieved, the
+type of copy (live page, third-party Wayback copy, browser text, GitHub API data, git history) and its SHA-256.
+The captured files are kept in a local preservation archive, not in this repository; the full list with hashes is
+[verification/external-captures.csv](../verification/external-captures.csv). Not captured: the Financial Times article
+text (paywall), the Matrix room history, and the Reddit user page.
