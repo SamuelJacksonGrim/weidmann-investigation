@@ -1,0 +1,267 @@
+From b79688423b058f55f2f14faac1ff333eecad4652 Mon Sep 17 00:00:00 2001
+From: Philipp Emanuel Weidmann <pew@worldwidemann.com>
+Date: Sun, 10 Mar 2024 15:46:38 +0530
+Subject: [PATCH] Add DRY repetition penalty
+
+Penalizes tokens that would extend the end of the input into a sequence that has previously occurred.
+---
+ extensions/openai/typing.py |  4 ++
+ modules/loaders.py          | 12 ++++++
+ modules/presets.py          |  6 ++-
+ modules/sampler_hijack.py   | 86 ++++++++++++++++++++++++++++++++++++-
+ modules/text_generation.py  |  2 +-
+ modules/ui.py               |  4 ++
+ modules/ui_parameters.py    |  4 ++
+ 7 files changed, 115 insertions(+), 3 deletions(-)
+
+diff --git a/extensions/openai/typing.py b/extensions/openai/typing.py
+index 3ae02e68..fbc44ba7 100644
+--- a/extensions/openai/typing.py
++++ b/extensions/openai/typing.py
+@@ -22,6 +22,10 @@ class GenerationOptions(BaseModel):
+     top_a: float = 0
+     epsilon_cutoff: float = 0
+     eta_cutoff: float = 0
++    dry_allowed_length: int = 2
++    dry_multiplier: float = 0
++    dry_base: float = 1.75
++    dry_sequence_breakers: str = '["\\n", ":", "\\"", "*"]'
+     guidance_scale: float = 1
+     negative_prompt: str = ''
+     penalty_alpha: float = 0
+diff --git a/modules/loaders.py b/modules/loaders.py
+index f1c44a90..99a6ffc1 100644
+--- a/modules/loaders.py
++++ b/modules/loaders.py
+@@ -177,6 +177,10 @@ def transformers_samplers():
+         'typical_p',
+         'epsilon_cutoff',
+         'eta_cutoff',
++        'dry_allowed_length',
++        'dry_multiplier',
++        'dry_base',
++        'dry_sequence_breakers',
+         'tfs',
+         'top_a',
+         'repetition_penalty',
+@@ -254,6 +258,10 @@ loaders_samplers = {
+         'typical_p',
+         'epsilon_cutoff',
+         'eta_cutoff',
++        'dry_allowed_length',
++        'dry_multiplier',
++        'dry_base',
++        'dry_sequence_breakers',
+         'tfs',
+         'top_a',
+         'repetition_penalty',
+@@ -313,6 +321,10 @@ loaders_samplers = {
+         'typical_p',
+         'epsilon_cutoff',
+         'eta_cutoff',
++        'dry_allowed_length',
++        'dry_multiplier',
++        'dry_base',
++        'dry_sequence_breakers',
+         'tfs',
+         'top_a',
+         'repetition_penalty',
+diff --git a/modules/presets.py b/modules/presets.py
+index 7a041311..2f15dfe7 100644
+--- a/modules/presets.py
++++ b/modules/presets.py
+@@ -32,6 +32,10 @@ def default_preset():
+         'top_a': 0,
+         'epsilon_cutoff': 0,
+         'eta_cutoff': 0,
++        'dry_allowed_length': 2,
++        'dry_multiplier': 0,
++        'dry_base': 1.75,
++        'dry_sequence_breakers': '["\\n", ":", "\\"", "*"]',
+         'guidance_scale': 1,
+         'penalty_alpha': 0,
+         'mirostat_mode': 0,
+@@ -44,7 +48,7 @@ def default_preset():
+         'num_beams': 1,
+         'length_penalty': 1,
+         'early_stopping': False,
+-        'sampler_priority': 'temperature\ndynamic_temperature\nquadratic_sampling\ntop_k\ntop_p\ntypical_p\nepsilon_cutoff\neta_cutoff\ntfs\ntop_a\nmin_p\nmirostat'
++        'sampler_priority': 'temperature\ndynamic_temperature\nquadratic_sampling\ndry\ntop_k\ntop_p\ntypical_p\nepsilon_cutoff\neta_cutoff\ntfs\ntop_a\nmin_p\nmirostat'
+     }
+ 
+ 
+diff --git a/modules/sampler_hijack.py b/modules/sampler_hijack.py
+index da52f4d0..12ab37e1 100644
+--- a/modules/sampler_hijack.py
++++ b/modules/sampler_hijack.py
+@@ -1,3 +1,4 @@
++import json
+ import math
+ import pprint
+ 
+@@ -220,6 +221,70 @@ class TopALogitsWarper(LogitsWarper):
+         return scores
+ 
+ 
++class DRYLogitsWarper(LogitsWarper):
++    def __init__(self, allowed_length: int, multiplier: float, base: float, sequence_breakers: set[int]):
++        self.allowed_length = allowed_length
++        self.multiplier = multiplier
++        self.base = base
++        self.sequence_breakers = sequence_breakers
++
++    def __call__(self, input_ids: torch.LongTensor, scores: torch.FloatTensor) -> torch.FloatTensor:
++        for input_ids_row, scores_row in zip(input_ids, scores):
++            # Raw integer must be extracted here to check for set membership.
++            last_token = input_ids_row[-1].item()
++
++            if last_token in self.sequence_breakers:
++                continue
++
++            # Exclude the last token as it always matches.
++            match_indices = (input_ids_row[:-1] == last_token).nonzero()
++
++            # Stores the maximum matching sequence length
++            # for each token immediately following the sequence in the input.
++            match_lengths = {}
++
++            for i in match_indices:
++                next_token = input_ids_row[i+1].item()
++
++                if next_token in self.sequence_breakers:
++                    continue
++
++                # We have already found that `last_token` matches at this index,
++                # so the match is at least of length 1.
++                match_length = 1
++
++                # Extend the match backwards as far as possible.
++                while True:
++                    j = i - match_length
++                    if j < 0:
++                        # Start of input reached.
++                        break
++
++                    previous_token = input_ids_row[-(match_length+1)].item()
++                    if input_ids_row[j] != previous_token:
++                        # Start of match reached.
++                        break
++
++                    if previous_token in self.sequence_breakers:
++                        # Sequence-breaking token reached.
++                        break
++
++                    match_length += 1
++
++                if next_token in match_lengths:
++                    match_lengths[next_token] = max(match_length, match_lengths[next_token])
++                else:
++                    match_lengths[next_token] = match_length
++
++            # Apply penalties.
++            for token, match_length in match_lengths.items():
++                if match_length >= self.allowed_length:
++                    penalty = self.multiplier * self.base ** (match_length - self.allowed_length)
++                    scores_row[token] -= penalty
++
++        return scores
++
++
+ class MirostatLogitsWarper(LogitsWarper):
+     def __init__(self, mirostat_mode: int, mirostat_tau: float, mirostat_eta: float, filter_value: float = -float("Inf"), min_tokens_to_keep: int = 1):
+         if mirostat_mode not in [2]:
+@@ -352,6 +417,20 @@ def get_logits_warper_patch(self, generation_config):
+             )
+         )
+ 
++    if generation_config.dry_multiplier is not None and generation_config.dry_multiplier > 0.0:
++        sequence_breaker_strings = json.loads(generation_config.dry_sequence_breakers)
++        # Prefix with 'a' to get the correct encoding of the token at the end of a text.
++        sequence_breakers = {shared.tokenizer.encode(f'a{s}')[-1] for s in sequence_breaker_strings}
++
++        warpers_to_add.append(
++            DRYLogitsWarper(
++                allowed_length=generation_config.dry_allowed_length,
++                multiplier=generation_config.dry_multiplier,
++                base=generation_config.dry_base,
++                sequence_breakers=sequence_breakers,
++            )
++        )
++
+     if generation_config.min_p is not None and 0.0 < generation_config.min_p <= 1.0:
+         warpers_to_add.append(
+             MinPLogitsWarper(
+@@ -411,6 +490,7 @@ def get_logits_warper_patch(self, generation_config):
+         'DynamicTemperatureLogitsWarper': 'dynamic_temperature',
+         'EpsilonLogitsWarper': 'epsilon_cutoff',
+         'EtaLogitsWarper': 'eta_cutoff',
++        'DRYLogitsWarper': 'dry',
+         'MinPLogitsWarper': 'min_p',
+         'MirostatLogitsWarper': 'mirostat',
+         'QuadraticSamplingLogitsWarper': 'quadratic_sampling',
+@@ -477,6 +557,10 @@ def generation_config_init_patch(self, **kwargs):
+     self.smoothing_curve = kwargs.pop("smoothing_curve", 1.0)
+     self.tfs = kwargs.pop("tfs", 1.0)
+     self.top_a = kwargs.pop("top_a", 0.0)
++    self.dry_allowed_length = kwargs.pop("dry_allowed_length", 2)
++    self.dry_multiplier = kwargs.pop("dry_multiplier", 0.0)
++    self.dry_base = kwargs.pop("dry_base", 1.75)
++    self.dry_sequence_breakers = kwargs.pop("dry_sequence_breakers", '["\\n", ":", "\\"", "*"]')
+     self.mirostat_mode = kwargs.pop("mirostat_mode", 0)
+     self.mirostat_eta = kwargs.pop("mirostat_eta", 0.1)
+     self.mirostat_tau = kwargs.pop("mirostat_tau", 5)
+@@ -484,7 +568,7 @@ def generation_config_init_patch(self, **kwargs):
+     self.presence_penalty = kwargs.pop("presence_penalty", 0)
+     self.frequency_penalty = kwargs.pop("frequency_penalty", 0)
+     self.temperature_last = kwargs.pop("temperature_last", False)
+-    self.sampler_priority = kwargs.pop("sampler_priority", ['temperature', 'dynamic_temperature', 'quadratic_sampling', 'top_k', 'top_p', 'typical_p', 'epsilon_cutoff', 'eta_cutoff', 'tfs', 'top_a', 'min_p', 'mirostat'])
++    self.sampler_priority = kwargs.pop("sampler_priority", ['temperature', 'dynamic_temperature', 'quadratic_sampling', 'dry', 'top_k', 'top_p', 'typical_p', 'epsilon_cutoff', 'eta_cutoff', 'tfs', 'top_a', 'min_p', 'mirostat'])
+ 
+ 
+ def hijack_samplers():
+diff --git a/modules/text_generation.py b/modules/text_generation.py
+index d1a59a9d..ca75bd6c 100644
+--- a/modules/text_generation.py
++++ b/modules/text_generation.py
+@@ -287,7 +287,7 @@ def get_reply_from_output_ids(output_ids, state=None, starting_from=0):
+ 
+ def generate_reply_HF(question, original_question, seed, state, stopping_strings=None, is_chat=False):
+     generate_params = {}
+-    for k in ['max_new_tokens', 'temperature', 'temperature_last', 'dynamic_temperature', 'dynatemp_low', 'dynatemp_high', 'dynatemp_exponent', 'smoothing_factor', 'smoothing_curve', 'top_p', 'min_p', 'top_k', 'repetition_penalty', 'presence_penalty', 'frequency_penalty', 'repetition_penalty_range', 'typical_p', 'tfs', 'top_a', 'guidance_scale', 'penalty_alpha', 'mirostat_mode', 'mirostat_tau', 'mirostat_eta', 'do_sample', 'encoder_repetition_penalty', 'no_repeat_ngram_size', 'min_length', 'num_beams', 'length_penalty', 'early_stopping']:
++    for k in ['max_new_tokens', 'temperature', 'temperature_last', 'dynamic_temperature', 'dynatemp_low', 'dynatemp_high', 'dynatemp_exponent', 'smoothing_factor', 'smoothing_curve', 'top_p', 'min_p', 'top_k', 'repetition_penalty', 'presence_penalty', 'frequency_penalty', 'repetition_penalty_range', 'typical_p', 'tfs', 'top_a', 'dry_allowed_length', 'dry_multiplier', 'dry_base', 'dry_sequence_breakers', 'guidance_scale', 'penalty_alpha', 'mirostat_mode', 'mirostat_tau', 'mirostat_eta', 'do_sample', 'encoder_repetition_penalty', 'no_repeat_ngram_size', 'min_length', 'num_beams', 'length_penalty', 'early_stopping']:
+         if k in state:
+             generate_params[k] = state[k]
+ 
+diff --git a/modules/ui.py b/modules/ui.py
+index 4a03f843..667f2b86 100644
+--- a/modules/ui.py
++++ b/modules/ui.py
+@@ -133,6 +133,10 @@ def list_interface_input_elements():
+         'typical_p',
+         'epsilon_cutoff',
+         'eta_cutoff',
++        'dry_allowed_length',
++        'dry_multiplier',
++        'dry_base',
++        'dry_sequence_breakers',
+         'repetition_penalty',
+         'presence_penalty',
+         'frequency_penalty',
+diff --git a/modules/ui_parameters.py b/modules/ui_parameters.py
+index f809b535..6e6d26e0 100644
+--- a/modules/ui_parameters.py
++++ b/modules/ui_parameters.py
+@@ -41,6 +41,10 @@ def create_ui(default_preset):
+                             shared.gradio['top_a'] = gr.Slider(0.0, 1.0, value=generate_params['top_a'], step=0.01, label='top_a')
+                             shared.gradio['epsilon_cutoff'] = gr.Slider(0, 9, value=generate_params['epsilon_cutoff'], step=0.01, label='epsilon_cutoff')
+                             shared.gradio['eta_cutoff'] = gr.Slider(0, 20, value=generate_params['eta_cutoff'], step=0.01, label='eta_cutoff')
++                            shared.gradio['dry_allowed_length'] = gr.Slider(1, 20, value=generate_params['dry_allowed_length'], step=1, label='dry_allowed_length')
++                            shared.gradio['dry_multiplier'] = gr.Slider(0, 5, value=generate_params['dry_multiplier'], step=0.01, label='dry_multiplier')
++                            shared.gradio['dry_base'] = gr.Slider(1, 4, value=generate_params['dry_base'], step=0.01, label='dry_base')
++                            shared.gradio['dry_sequence_breakers'] = gr.Textbox(value=generate_params['dry_sequence_breakers'], label='dry_sequence_breakers')
+ 
+                         with gr.Column():
+                             shared.gradio['guidance_scale'] = gr.Slider(-0.5, 2.5, step=0.05, value=generate_params['guidance_scale'], label='guidance_scale', info='For CFG. 1.5 is a good value.')
+-- 
+2.56.0.windows.3
+

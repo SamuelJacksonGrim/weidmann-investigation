@@ -1,0 +1,29 @@
+From 8177528d613a514278d31603d50be3244b0c493e Mon Sep 17 00:00:00 2001
+From: Philipp Emanuel Weidmann <pew@worldwidemann.com>
+Date: Mon, 29 Jul 2024 09:51:26 +0530
+Subject: [PATCH] Limit match length
+
+Avoids quadratic runtime and potential DoS with adversarial inputs
+
+Ref https://github.com/oobabooga/text-generation-webui/pull/6047
+---
+ mistralrs-core/src/sampler.rs | 3 ++-
+ 1 file changed, 2 insertions(+), 1 deletion(-)
+
+diff --git a/mistralrs-core/src/sampler.rs b/mistralrs-core/src/sampler.rs
+index 11f4aece..1830ef57 100644
+--- a/mistralrs-core/src/sampler.rs
++++ b/mistralrs-core/src/sampler.rs
+@@ -498,7 +498,8 @@ impl Sampler {
+ 
+                 let mut match_length = 1;
+ 
+-                loop {
++                // Limit match length to avoid quadratic runtime and potential DoS with adversarial inputs.
++                while match_length < 50 {
+                     if match_length > i {
+                         // Start of input
+                         break;
+-- 
+2.56.0.windows.3
+

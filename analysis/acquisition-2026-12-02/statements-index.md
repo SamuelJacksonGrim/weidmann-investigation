@@ -1,6 +1,6 @@
 # Attributable professional statements: p-e-w, 2026-04-22 to 2026-12-01
 
-Generated 2026-12-02T01:12:21Z from captured evidence. Every row is something posted under the p-e-w account (or a git commit authored as Weidmann); attribution here means account attribution only. Excerpts are truncated: read the full text in the artifact. The full index for all years is statements-index.csv.
+Generated 2026-12-02T01:50:18Z from captured evidence. Every row is something posted under the p-e-w account (or a git commit authored as Weidmann); attribution here means account attribution only. Excerpts are truncated: read the full text in the artifact. The full index for all years is statements-index.csv.
 
 | UTC | Platform | Kind | Where | Excerpt |
 | --- | --- | --- | --- | --- |

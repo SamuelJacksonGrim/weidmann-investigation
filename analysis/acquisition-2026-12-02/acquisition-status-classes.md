@@ -1,6 +1,6 @@
 # Unavailable vs absent vs not attempted
 
-Generated 2026-12-02T01:12:21Z.
+Generated 2026-12-02T01:50:18Z.
 
 - **unavailable**: the information exists but couldn't be read (paywall, gated, needs membership).
 - **absent**: there is nothing at the source to capture.

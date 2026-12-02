@@ -1,0 +1,37 @@
+From 8deac828cfc69c63775f576c52fc1672e69660e7 Mon Sep 17 00:00:00 2001
+From: Philipp Emanuel Weidmann <pew@worldwidemann.com>
+Date: Fri, 29 Nov 2024 09:44:21 +0530
+Subject: [PATCH] Prevent NPE in `deallocate_pages`
+
+If `deallocate_pages` is called on a job for which `allocate_pages`
+has not been called (see `iterate_start_jobs` for conditions under
+which this is true), `allocated_pages` is `None`, raising a NPE
+when attempting to iterate.
+
+In particular, this prevents `clear_queue` from working. In
+practice, this problem readily occurs when starting a few jobs
+and then calling `clear_queue`.
+---
+ exllamav2/generator/dynamic.py | 7 ++++---
+ 1 file changed, 4 insertions(+), 3 deletions(-)
+
+diff --git a/exllamav2/generator/dynamic.py b/exllamav2/generator/dynamic.py
+index d2e7b4a..835174a 100644
+--- a/exllamav2/generator/dynamic.py
++++ b/exllamav2/generator/dynamic.py
+@@ -2545,8 +2545,9 @@ class ExLlamaV2DynamicJob:
+             self.generator.all_pages[0].backup()
+ 
+         for seq in self.sequences:
+-            for page in seq.allocated_pages:
+-                page.sub_ref()
+-            seq.allocated_pages = []
++            if seq.allocated_pages is not None:
++                for page in seq.allocated_pages:
++                    page.sub_ref()
++                seq.allocated_pages = []
+ 
+         self.generator.validate_cache()
+-- 
+2.56.0.windows.3
+

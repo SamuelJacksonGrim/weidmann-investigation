@@ -1,11 +1,11 @@
 # Revision chronology: heretic discussion #330
 
-Generated 2026-12-02T01:12:05Z from captured evidence (run 20261201T231243Z); no live requests.
+Generated 2026-12-02T01:49:56Z from captured evidence (run 20261201T231243Z); no live requests.
 Cut-off for before/after: 2026-11-28.
 
 Sources:
-- `archives/github-metadata/p-e-w/heretic/20261201T231243Z/edit_history.json` (sha256 `a7b4c36da04049fe…`)
-- `archives/github-metadata/p-e-w/heretic/20261201T231243Z/discussions.json` (sha256 `fcaec0e85357d9ed…`)
+- GitHub API data `edit_history.json`, saved 2026-12-01
+- GitHub API data `discussions.json`, saved 2026-12-01
 
 Thread items: 7; with recorded edits: 1.
 

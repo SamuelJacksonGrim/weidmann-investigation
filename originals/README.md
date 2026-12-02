@@ -1,6 +1,6 @@
 # Original publication files
 
-The three user-uploaded files are preserved unchanged. Their exact bytes are recorded in the [manifest](../verification/manifest.json).
+The three user-uploaded files are preserved unchanged. Any change to them would show in the git history.
 
 - [01-INVESTIGATIVE-DOSSIER.md](01-INVESTIGATIVE-DOSSIER.md) — [pinned upload](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/01-INVESTIGATIVE-DOSSIER.md#L1-L1663)
 - [02-FORENSIC-QUESTIONS.md](02-FORENSIC-QUESTIONS.md) — [pinned upload](https://github.com/SamuelJacksonGrim/weidmann-investigation/blob/0fdb440e0c6e3c7137617aeef7df8e364d6d291c/originals/02-FORENSIC-QUESTIONS.md#L1-L458)

@@ -1,0 +1,41 @@
+From a7ba4a2a7d0ad7aad4897ed18f07cb0f419a19e0 Mon Sep 17 00:00:00 2001
+From: Philipp Emanuel Weidmann <pew@worldwidemann.com>
+Date: Mon, 29 Jul 2024 10:21:51 +0530
+Subject: [PATCH] "Fix" sequence breaker tokenization
+
+Most tokenizers encode punctuation tokens differently depending on where they occur in the input, and which tokens surround them. With the default sequence breakers, the appropriate encoding usually corresponds to the encoding produced when the token occurs after a word, rather than by itself. To emulate this, prefix the token with "a" before encoding, and extract the final token of the result.
+
+See https://github.com/LostRuins/koboldcpp/pull/982 for a correct solution to this problem.
+---
+ mistralrs-core/src/sampler.rs | 9 +++++++--
+ 1 file changed, 7 insertions(+), 2 deletions(-)
+
+diff --git a/mistralrs-core/src/sampler.rs b/mistralrs-core/src/sampler.rs
+index 1830ef57..d43acb0d 100644
+--- a/mistralrs-core/src/sampler.rs
++++ b/mistralrs-core/src/sampler.rs
+@@ -116,14 +116,19 @@ impl DrySamplingParamsInner {
+                     .into_iter()
+                     .map(|breaker| {
+                         tokenizer
+-                            .encode(breaker.clone(), true)
++                            // Prefix with 'a' to get the correct encoding of the token at the end of a text.
++                            //
++                            // FIXME: This is a hack. See https://github.com/LostRuins/koboldcpp/pull/982
++                            //        for the correct solution which covers multi-token sequence breakers
++                            //        and ambiguous encodings.
++                            .encode(format!("a{breaker}"), true)
+                             .map_err(anyhow::Error::msg)
+                             .map(|enc| {
+                                 let ids = enc.get_ids();
+                                 if !ids.is_empty() {
+                                     None
+                                 } else {
+-                                    Some(ids[0])
++                                    Some(ids[ids.len() - 1])
+                                 }
+                             })
+                     })
+-- 
+2.56.0.windows.3
+

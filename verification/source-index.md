@@ -1,63 +1,63 @@
 # Source index
 
-57 distinct URL references transcribed from the originals. IDs S01–S12 and N01–N08 are retained; URL identifiers supplement them. `Captured` says what the 2026-12-01/02 acquisition preserved.
+All 57 sources transcribed from the original documents. Each links to its page.
 
-| ID | Source | URL | Category | Captured |
+| ID | Source | Category | Published | Status |
 | --- | --- | --- | --- | --- |
-| S01 | Developer Profile | [Source](https://github.com/p-e-w) | repository-records | live page; GitHub profile + 38 repositories (API) |
-| S02 | Heretic | [Source](https://github.com/p-e-w/heretic) | repository-records | live page; full git history + all issues, PRs, discussions, edit histories (API) |
-| S03 | Meta Legal Notice Announcement | [Source](https://www.reddit.com/r/LocalLLaMA/comments/1tjmvx6/heretic_has_been_served_a_legal_notice_by_meta_inc/) | legal-correspondence | Wayback copy 2026-05-21 (third party); browser text (Samuel's Chrome) |
-| S04 | Resilient Infrastructure Discussion | [Source](https://github.com/p-e-w/heretic/discussions/330) | primary-statements | live page; discussion + all comments + edit history (API) |
-| S05 | July Announcement | [Source](https://github.com/p-e-w/heretic/issues/401) | primary-statements | live page; issue + all comments + edit history (API); body never edited |
-| S06 | Lophius | [Source](https://github.com/p-e-w/lophius) | repository-records | live page; full git history + issues, PRs (API) |
-| S07 | Heretic Release History | [Source](https://github.com/p-e-w/heretic/releases) | repository-records | live page; all releases + assets (API) |
-| S08 | Heretic Commit History | [Source](https://github.com/p-e-w/heretic/commits) | repository-records | live page; full git history (bundle) |
-| S09 | WIRED Interview | [Source](https://www.wired.com/story/tear-down-those-guardrails-meet-the-renegades-freeing-chatbots-from-corporate-enslavers/) | interviews | live page |
-| S10 | November Farewell | [Source](https://github.com/p-e-w/heretic/issues/601) | primary-statements | live page; issue + edit history (API); body never edited |
-| S11 | Final Heretic Commit | [Source](https://github.com/p-e-w/heretic/commit/cd315cbceb0232755a1e4402ac42a5ffb10398e1) | repository-records | live page; in the full git history (bundle) |
-| S12 | Research Coauthor Eulogy | [Source](https://gist.github.com/Hellisotherpeople/b6554c0e03c7bb9ab9b0829b9062ff09) | collaborator-testimony | live page |
-| N01 | The Hawk / IANS | [Source](https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-german-it-engineer-found-dead-in-bhopal) | news-coverage | Wayback copy 2026-12-01 (third party) |
-| N02 | India Today | [Source](https://www.indiatoday.in/cities/bhopal/story/bhopal-german-it-engineer-death-marital-dispute-police-probe-3050605-2026-11-30) | news-coverage | live page |
-| N03 | Free Press Journal | [Source](https://www.freepressjournal.in/amp/bhopal/41-year-old-german-it-engineer-found-dead-inside-locked-room-in-bhopal-police-probe-circumstances-and-possible-marital-discord) | news-coverage | live page |
-| N04 | Times of India | [Source](https://timesofindia.indiatimes.com/city/bhopal/41-year-old-german-techie-found-dead-with-throat-slit-in-bhopal/articleshow/136312326.cms) | news-coverage | live page |
-| N05 | Daily Pioneer | [Source](https://dailypioneer.com/amp/story/india/german-it-engineer-found-dead-in-locked-bhopal-room-suspects-marital-discord) | news-coverage | live page |
-| N06 | ThePrint / PTI | [Source](https://theprint.in/india/german-it-engineer-found-dead-with-throat-slit-at-bhopal-home-police-suspect-suicide/3114070/) | news-coverage | live page |
-| N07 | Indian Express | [Source](https://indianexpress.com/article/india/german-ai-researcher-philipp-emanuel-weidmann-heretic-founder-found-dead-github-post-10986683/) | news-coverage | live page |
-| N08 | Hindustan Times | [Source](https://www.hindustantimes.com/india-news/german-it-engineer-found-dead-at-bhopal-home-suicide-suspected-101796113942894-amp.html) | news-coverage | live page |
-| URL-001 | https://github.com/oobabooga/text-generation-webui | [Source](https://github.com/oobabooga/text-generation-webui) | repository-records | live page |
-| URL-002 | https://codeberg.org/p-e-w/heretic | [Source](https://codeberg.org/p-e-w/heretic) | infrastructure-records | live page; full git history of the Codeberg mirror (bundle) |
-| URL-003 | https://vault.fbi.gov/cointel-pro | [Source](https://vault.fbi.gov/cointel-pro) | historical-precedents | Wayback copy 2026-11-19 (third party) |
-| URL-004 | https://www.justice.gov/ | [Source](https://www.justice.gov/) | historical-precedents | live page |
-| URL-005 | https://gist.github.com/SamuelJacksonGrim/55dcbb2156c94945a4 | [Source](https://gist.github.com/SamuelJacksonGrim/55dcbb2156c94945a4b103f32ebb85ef) | publication | live page |
-| URL-006 | https://dial112.mppolice.gov.in/about.php | [Source](https://dial112.mppolice.gov.in/about.php) | police-records | live page |
-| URL-007 | https://www.reddit.com/user/-p-e-w-/ | [Source](https://www.reddit.com/user/-p-e-w-/) | repository-records | not captured: Reddit serves scripts an empty page; a browser capture is still to do |
-| URL-008 | https://huggingface.co/p-e-w | [Source](https://huggingface.co/p-e-w) | repository-records | live page; 30 models + 1 dataset: cards, file lists, commit histories (API) |
-| URL-009 | https://news.ycombinator.com/user?id=p-e-w | [Source](https://news.ycombinator.com/user?id=p-e-w) | repository-records | live page; HN user record (API); comments not fetched |
-| URL-010 | https://worldwidemann.com/ | [Source](https://worldwidemann.com/) | repository-records | live page |
-| URL-011 | https://heretic-project.org/ | [Source](https://heretic-project.org/) | infrastructure-records | live page |
-| URL-012 | https://matrix.to/#/#heretic:matrix.org | [Source](https://matrix.to/#/#heretic:matrix.org) | infrastructure-records | live page; link page only; room history needs a Matrix client |
-| URL-013 | https://homeland.house.gov/2026/04/24/icymi-politico-house-l | [Source](https://homeland.house.gov/2026/04/24/icymi-politico-house-lawmakers-get-a-chilling-demo-of-jailbroken-ai/) | institutional-research | live page |
-| URL-014 | https://alice.io/blog/okay-here-is-how-to-build-a-bomb-milli | [Source](https://alice.io/blog/okay-here-is-how-to-build-a-bomb-millions-download-dangerous-llms) | institutional-research | live page |
-| URL-015 | https://www.ft.com/content/5630ed79-a263-41ed-9a1a-321617ae3 | [Source](https://www.ft.com/content/5630ed79-a263-41ed-9a1a-321617ae310e) | interviews | not captured: paywall (live site refuses; Wayback holds only the subscribe page) |
-| URL-016 | https://www.irishtimes.com/business/2026/05/25/ai-guardrails | [Source](https://www.irishtimes.com/business/2026/05/25/ai-guardrails-stripped-from-meta-and-google-models-in-minutes/) | interviews | live page |
-| URL-017 | https://www.reddit.com/r/LocalLLaMA/comments/1tna22m/the_fin | [Source](https://www.reddit.com/r/LocalLLaMA/comments/1tna22m/the_financial_times_has_published_an_article/) | primary-statements | Wayback copy 2026-07-18 (third party); browser text (Samuel's Chrome) |
-| URL-018 | https://futurism.com/artificial-intelligence/tools-strip-ai- | [Source](https://futurism.com/artificial-intelligence/tools-strip-ai-guardrails-in-minutes) | news-coverage | live page |
-| URL-019 | https://tech.yahoo.com/ai/articles/tools-strip-ai-guardrails | [Source](https://tech.yahoo.com/ai/articles/tools-strip-ai-guardrails-minutes-151557888.html) | news-coverage | live page |
-| URL-020 | https://www.readthepeak.com/p/one-simple-trick-for-breaking- | [Source](https://www.readthepeak.com/p/one-simple-trick-for-breaking-down-ai-guardrails) | news-coverage | live page |
-| URL-021 | https://gigazine.net/gsc_news/en/20260527-ai-safety-control- | [Source](https://gigazine.net/gsc_news/en/20260527-ai-safety-control-strip) | news-coverage | live page |
-| URL-022 | https://www.akerman.com/en/perspectives/open-weight-ai-model | [Source](https://www.akerman.com/en/perspectives/open-weight-ai-models-safety-guardrails-can-be-removed-in-minutes-using-free-publicly-available-tools.html) | news-coverage | live page |
-| URL-023 | https://homeland.house.gov/2026/05/28/media-advisory-subcomm | [Source](https://homeland.house.gov/2026/05/28/media-advisory-subcommittee-chairman-ogles-announces-hearing-on-frontier-ai-agentic-ai-systems-and-the-future-of-cybersecurity/) | institutional-research | live page |
-| URL-024 | https://docs.house.gov/Committee/Calendar/ByEvent.aspx?Event | [Source](https://docs.house.gov/Committee/Calendar/ByEvent.aspx?EventId=119258) | institutional-research | live page |
-| URL-025 | https://homeland.house.gov/2026/06/04/subcommittee-chairman- | [Source](https://homeland.house.gov/2026/06/04/subcommittee-chairman-ogles-opens-hearing-on-frontier-ai-models-the-future-of-cybersecurity/) | institutional-research | live page |
-| URL-026 | https://www.wuft.org/2026-05-31/these-ai-models-are-free-pri | [Source](https://www.wuft.org/2026-05-31/these-ai-models-are-free-private-and-will-never-say-no) | interviews | live page |
-| URL-027 | https://www.wuwf.org/2026-05-31/these-ai-models-are-free-pri | [Source](https://www.wuwf.org/2026-05-31/these-ai-models-are-free-private-and-will-never-say-no) | interviews | live page |
-| URL-028 | https://www.reddit.com/r/LocalLLaMA/comments/1u5lmge/introdu | [Source](https://www.reddit.com/r/LocalLLaMA/comments/1u5lmge/introducing_the_heretic_grimoire_the/) | primary-statements | Wayback copy 2026-07-06 (third party); browser text (Samuel's Chrome) |
-| URL-029 | https://arxiv.org/abs/2606.23375 | [Source](https://arxiv.org/abs/2606.23375) | repository-records | live page |
-| URL-030 | https://www.reddit.com/r/LocalLLaMA/comments/1ueeund/the_swi | [Source](https://www.reddit.com/r/LocalLLaMA/comments/1ueeund/the_swiss_federal_supreme_court_is_evaluating/) | primary-statements | Wayback copy 2026-07-03 (third party); browser text (Samuel's Chrome) |
-| URL-031 | https://huggingface.co/blog/VINAY-UMRETHE/heretic-grimoire-2 | [Source](https://huggingface.co/blog/VINAY-UMRETHE/heretic-grimoire-2026) | collaborator-testimony | live page |
-| URL-032 | https://github.com/p-e-w/heretic/pull/191 | [Source](https://github.com/p-e-w/heretic/pull/191) | repository-records | live page |
-| URL-033 | https://github.com/p-e-w/heretic/pull/303 | [Source](https://github.com/p-e-w/heretic/pull/303) | repository-records | live page |
-| URL-034 | https://github.com/p-e-w/heretic/pull/326 | [Source](https://github.com/p-e-w/heretic/pull/326) | repository-records | live page |
-| URL-035 | https://github.com/p-e-w/heretic/pull/352 | [Source](https://github.com/p-e-w/heretic/pull/352) | repository-records | live page |
-| URL-036 | https://arxiv.org/abs/2608.22758 | [Source](https://arxiv.org/abs/2608.22758) | repository-records | live page |
-| URL-037 | https://arxiv.org/abs/2608.22761 | [Source](https://arxiv.org/abs/2608.22761) | repository-records | live page |
+| [S01](../evidence/repository-records/S01.md) | Developer Profile | [Repository and research records](../evidence/repository-records/README.md) |  | in this repository |
+| [S02](../evidence/repository-records/S02.md) | Heretic | [Repository and research records](../evidence/repository-records/README.md) |  | in this repository |
+| [S03](../evidence/legal-correspondence/S03.md) | Heretic has been served a legal notice by Meta, Inc. | [Legal correspondence](../evidence/legal-correspondence/README.md) | 2026-05-21 | in this repository |
+| [S04](../evidence/primary-statements/S04.md) | Resilient Infrastructure Discussion | [Primary statements](../evidence/primary-statements/README.md) |  | in this repository |
+| [S05](../evidence/primary-statements/S05.md) | July Announcement | [Primary statements](../evidence/primary-statements/README.md) |  | in this repository |
+| [S06](../evidence/repository-records/S06.md) | Lophius | [Repository and research records](../evidence/repository-records/README.md) |  | in this repository |
+| [S07](../evidence/repository-records/S07.md) | Heretic Release History | [Repository and research records](../evidence/repository-records/README.md) |  | in this repository |
+| [S08](../evidence/repository-records/S08.md) | Heretic Commit History | [Repository and research records](../evidence/repository-records/README.md) |  | in this repository |
+| [S09](../evidence/interviews/S09.md) | Tear Down Those Guardrails! Meet the Renegades Freeing Chatbots From C | [Interviews](../evidence/interviews/README.md) | 2026-11-10 | summarized and linked |
+| [S10](../evidence/primary-statements/S10.md) | November Farewell | [Primary statements](../evidence/primary-statements/README.md) |  | in this repository |
+| [S11](../evidence/repository-records/S11.md) | Final Heretic Commit | [Repository and research records](../evidence/repository-records/README.md) |  | in this repository |
+| [S12](../evidence/collaborator-testimony/S12.md) | Philipp Emanuel Weidmann (p-e-w): Our Era's Aaron Swartz | [Collaborator testimony](../evidence/collaborator-testimony/README.md) |  | summarized and linked |
+| [N01](../evidence/news-coverage/N01.md) | MP: German IT engineer found dead in Bhopal | [News coverage](../evidence/news-coverage/README.md) | 2026-11-30 | summarized and linked |
+| [N02](../evidence/news-coverage/N02.md) | German techie cuts throat with grinder, dies in Bhopal after wife's di | [News coverage](../evidence/news-coverage/README.md) | 2026-11-30 | summarized and linked |
+| [N03](../evidence/news-coverage/N03.md) | 41-Year-Old German IT Engineer Found Dead Inside Locked Room In Bhopal | [News coverage](../evidence/news-coverage/README.md) |  | summarized and linked |
+| [N04](../evidence/news-coverage/N04.md) | 41-year-old German techie found dead with throat slit in Bhopal | [News coverage](../evidence/news-coverage/README.md) | 2026-12-01 | summarized and linked |
+| [N05](../evidence/news-coverage/N05.md) | German IT engineer found dead in locked Bhopal room, suspects marital  | [News coverage](../evidence/news-coverage/README.md) |  | summarized and linked |
+| [N06](../evidence/news-coverage/N06.md) | German IT engineer found dead with throat slit at Bhopal home, police  | [News coverage](../evidence/news-coverage/README.md) | 2026-12-01 | summarized and linked |
+| [N07](../evidence/news-coverage/N07.md) | German AI researcher found dead 'in pool of blood' at Bhopal home | [News coverage](../evidence/news-coverage/README.md) | 2026-12-01 | summarized and linked |
+| [N08](../evidence/news-coverage/N08.md) | German IT engineer found dead at Bhopal home, suicide suspected | [News coverage](../evidence/news-coverage/README.md) | 2026-12-01 | summarized and linked |
+| [URL-001](../evidence/repository-records/URL-001.md) | github.com | [Repository and research records](../evidence/repository-records/README.md) |  | in this repository |
+| [URL-002](../evidence/infrastructure-records/URL-002.md) | codeberg.org | [Infrastructure records](../evidence/infrastructure-records/README.md) |  | in this repository |
+| [URL-003](../evidence/historical-precedents/URL-003.md) | COINTELPRO | [Historical precedents](../evidence/historical-precedents/README.md) |  | summarized and linked |
+| [URL-004](../evidence/historical-precedents/URL-004.md) | www.justice.gov | [Historical precedents](../evidence/historical-precedents/README.md) |  | summarized and linked |
+| [URL-005](../evidence/publication/URL-005.md) | gist.github.com | [Original publication](../evidence/publication/README.md) |  | summarized and linked |
+| [URL-006](../evidence/police-records/URL-006.md) | About MP Police - Dial 112 Emergency Services | [Police records and public procedures](../evidence/police-records/README.md) |  | summarized and linked |
+| [URL-007](../evidence/repository-records/URL-007.md) | www.reddit.com | [Repository and research records](../evidence/repository-records/README.md) |  | not captured |
+| [URL-008](../evidence/repository-records/URL-008.md) | huggingface.co | [Repository and research records](../evidence/repository-records/README.md) |  | in this repository |
+| [URL-009](../evidence/repository-records/URL-009.md) | news.ycombinator.com | [Repository and research records](../evidence/repository-records/README.md) |  | summarized and linked |
+| [URL-010](../evidence/repository-records/URL-010.md) | World Wide Mann | [Repository and research records](../evidence/repository-records/README.md) |  | in this repository |
+| [URL-011](../evidence/infrastructure-records/URL-011.md) | Heretic | [Infrastructure records](../evidence/infrastructure-records/README.md) |  | in this repository |
+| [URL-012](../evidence/infrastructure-records/URL-012.md) | matrix.to | [Infrastructure records](../evidence/infrastructure-records/README.md) |  | summarized and linked |
+| [URL-013](../evidence/institutional-research/URL-013.md) | ICYMI—Politico: House Lawmakers Get a Chilling Demo of ‘Jailbroken’ AI | [Institutional research and policy records](../evidence/institutional-research/README.md) | April 24,  | summarized and linked |
+| [URL-014](../evidence/institutional-research/URL-014.md) | Millions Are Downloading Dangerous, Uncensored AI Models | [Institutional research and policy records](../evidence/institutional-research/README.md) |  | summarized and linked |
+| [URL-015](../evidence/interviews/URL-015.md) | www.ft.com | [Interviews](../evidence/interviews/README.md) |  | not captured |
+| [URL-016](../evidence/interviews/URL-016.md) | AI guardrails stripped from Meta and Google models in minutes | [Interviews](../evidence/interviews/README.md) | 2026-05-25 | summarized and linked |
+| [URL-017](../evidence/primary-statements/URL-017.md) | The Financial Times has published an article about Heretic | [Primary statements](../evidence/primary-statements/README.md) | 2026-05-25 | in this repository |
+| [URL-018](../evidence/news-coverage/URL-018.md) | New Tools Strip AI Guardrails In Minutes, Allowing Them to Give Instru | [News coverage](../evidence/news-coverage/README.md) | 2026-05-26 | summarized and linked |
+| [URL-019](../evidence/news-coverage/URL-019.md) | New Tools Strip AI Guardrails In Minutes, Allowing Them to Give Instru | [News coverage](../evidence/news-coverage/README.md) |  | summarized and linked |
+| [URL-020](../evidence/news-coverage/URL-020.md) | One simple trick for breaking down AI guardrails | [News coverage](../evidence/news-coverage/README.md) | 2026-05-26 | summarized and linked |
+| [URL-021](../evidence/news-coverage/URL-021.md) | Reports indicate that Meta and Google's AI security measures can be by | [News coverage](../evidence/news-coverage/README.md) | May 27, 20 | summarized and linked |
+| [URL-022](../evidence/news-coverage/URL-022.md) | Open-Weight AI Models: Safety Guardrails Can Be Removed in Minutes Usi | [News coverage](../evidence/news-coverage/README.md) | May 27, 20 | summarized and linked |
+| [URL-023](../evidence/institutional-research/URL-023.md) | MEDIA ADVISORY: Subcommittee Chairman Ogles Announces Hearing on Front | [Institutional research and policy records](../evidence/institutional-research/README.md) | May 28, 20 | summarized and linked |
+| [URL-024](../evidence/institutional-research/URL-024.md) | The AI Security Landscape: How Frontier Models, Agentic AI, and AI Cod | [Institutional research and policy records](../evidence/institutional-research/README.md) |  | summarized and linked |
+| [URL-025](../evidence/institutional-research/URL-025.md) | Subcommittee Chairman Ogles Opens Hearing on Frontier AI Models, the F | [Institutional research and policy records](../evidence/institutional-research/README.md) | June 4, 20 | summarized and linked |
+| [URL-026](../evidence/interviews/URL-026.md) | These AI models are free, private, and will never say 'no' | [Interviews](../evidence/interviews/README.md) | 2026-05-31 | summarized and linked |
+| [URL-027](../evidence/interviews/URL-027.md) | These AI models are free, private, and will never say 'no' | [Interviews](../evidence/interviews/README.md) | 2026-05-31 | summarized and linked |
+| [URL-028](../evidence/primary-statements/URL-028.md) | Introducing the Heretic Grimoire: The takedown-resilient, local-first  | [Primary statements](../evidence/primary-statements/README.md) | 2026-06-14 | in this repository |
+| [URL-029](../evidence/repository-records/URL-029.md) | Measuring & Mitigating Over-Alignment for LLMs in Multilingual Crimina | [Repository and research records](../evidence/repository-records/README.md) |  | summarized and linked |
+| [URL-030](../evidence/primary-statements/URL-030.md) | The Swiss Federal Supreme Court is evaluating Heretic | [Primary statements](../evidence/primary-statements/README.md) | 2026-06-24 | in this repository |
+| [URL-031](../evidence/collaborator-testimony/URL-031.md) | Heretic Grimoire | [Collaborator testimony](../evidence/collaborator-testimony/README.md) |  | summarized and linked |
+| [URL-032](../evidence/repository-records/URL-032.md) | Heretic pull request #191: feat: reproducibility when saving & uploadi | [Repository and research records](../evidence/repository-records/README.md) |  | in this repository |
+| [URL-033](../evidence/repository-records/URL-033.md) | Heretic pull request #303: fix: improve the reproducibility system | [Repository and research records](../evidence/repository-records/README.md) |  | in this repository |
+| [URL-034](../evidence/repository-records/URL-034.md) | Heretic pull request #326: feat: automatically reproduce model from re | [Repository and research records](../evidence/repository-records/README.md) |  | in this repository |
+| [URL-035](../evidence/repository-records/URL-035.md) | Heretic pull request #352: fix: fix issues in automatic reproduction s | [Repository and research records](../evidence/repository-records/README.md) |  | in this repository |
+| [URL-036](../evidence/repository-records/URL-036.md) | XTC: Head-Aware Sampling by Excluding Top Choices | [Repository and research records](../evidence/repository-records/README.md) |  | summarized and linked |
+| [URL-037](../evidence/repository-records/URL-037.md) | Don't Repeat Yourself: Stopping Verbatim Loops at Sampling Time | [Repository and research records](../evidence/repository-records/README.md) |  | summarized and linked |

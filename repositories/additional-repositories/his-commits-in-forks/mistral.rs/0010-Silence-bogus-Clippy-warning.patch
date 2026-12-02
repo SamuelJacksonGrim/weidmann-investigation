@@ -1,0 +1,25 @@
+From fc0b39c265b1cb8419046568012bb2f6f0f5ee73 Mon Sep 17 00:00:00 2001
+From: Philipp Emanuel Weidmann <pew@worldwidemann.com>
+Date: Mon, 29 Jul 2024 09:02:00 +0530
+Subject: [PATCH] Silence bogus Clippy warning
+
+Clippy's suggestion cannot be implemented because of borrowing issues
+---
+ mistralrs-core/src/sampler.rs | 1 +
+ 1 file changed, 1 insertion(+)
+
+diff --git a/mistralrs-core/src/sampler.rs b/mistralrs-core/src/sampler.rs
+index fa9a7631..fe0e61ec 100644
+--- a/mistralrs-core/src/sampler.rs
++++ b/mistralrs-core/src/sampler.rs
+@@ -527,6 +527,7 @@ impl Sampler {
+                     match_length += 1;
+                 }
+ 
++                #[allow(clippy::map_entry)]
+                 if match_lengths.contains_key(&next_token) {
+                     match_lengths.insert(next_token, match_length.max(match_lengths[&next_token]));
+                 } else {
+-- 
+2.56.0.windows.3
+

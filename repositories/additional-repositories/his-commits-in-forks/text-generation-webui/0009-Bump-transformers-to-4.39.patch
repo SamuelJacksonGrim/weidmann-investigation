@@ -1,0 +1,137 @@
+From 3ce0d9221b1a0549135cbf3eb81a7bc5b1d64408 Mon Sep 17 00:00:00 2001
+From: oobabooga <112222186+oobabooga@users.noreply.github.com>
+Date: Thu, 28 Mar 2024 19:40:31 -0700
+Subject: [PATCH] Bump transformers to 4.39
+
+---
+ requirements.txt                 | 2 +-
+ requirements_amd.txt             | 2 +-
+ requirements_amd_noavx2.txt      | 2 +-
+ requirements_apple_intel.txt     | 2 +-
+ requirements_apple_silicon.txt   | 2 +-
+ requirements_cpu_only.txt        | 2 +-
+ requirements_cpu_only_noavx2.txt | 2 +-
+ requirements_noavx2.txt          | 2 +-
+ requirements_nowheels.txt        | 2 +-
+ 9 files changed, 9 insertions(+), 9 deletions(-)
+
+diff --git a/requirements.txt b/requirements.txt
+index da47bdfc..510a6b17 100644
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -22,7 +22,7 @@ safetensors==0.4.*
+ scipy
+ sentencepiece
+ tensorboard
+-transformers==4.38.*
++transformers==4.39.*
+ tqdm
+ wandb
+ 
+diff --git a/requirements_amd.txt b/requirements_amd.txt
+index 19689c97..39b5119b 100644
+--- a/requirements_amd.txt
++++ b/requirements_amd.txt
+@@ -20,7 +20,7 @@ safetensors==0.4.*
+ scipy
+ sentencepiece
+ tensorboard
+-transformers==4.38.*
++transformers==4.39.*
+ tqdm
+ wandb
+ 
+diff --git a/requirements_amd_noavx2.txt b/requirements_amd_noavx2.txt
+index 07aa8526..7aef1cdd 100644
+--- a/requirements_amd_noavx2.txt
++++ b/requirements_amd_noavx2.txt
+@@ -20,7 +20,7 @@ safetensors==0.4.*
+ scipy
+ sentencepiece
+ tensorboard
+-transformers==4.38.*
++transformers==4.39.*
+ tqdm
+ wandb
+ 
+diff --git a/requirements_apple_intel.txt b/requirements_apple_intel.txt
+index 729bb1d6..8c99dbe6 100644
+--- a/requirements_apple_intel.txt
++++ b/requirements_apple_intel.txt
+@@ -20,7 +20,7 @@ safetensors==0.4.*
+ scipy
+ sentencepiece
+ tensorboard
+-transformers==4.38.*
++transformers==4.39.*
+ tqdm
+ wandb
+ 
+diff --git a/requirements_apple_silicon.txt b/requirements_apple_silicon.txt
+index 3e96ed99..cc46f1a5 100644
+--- a/requirements_apple_silicon.txt
++++ b/requirements_apple_silicon.txt
+@@ -20,7 +20,7 @@ safetensors==0.4.*
+ scipy
+ sentencepiece
+ tensorboard
+-transformers==4.38.*
++transformers==4.39.*
+ tqdm
+ wandb
+ 
+diff --git a/requirements_cpu_only.txt b/requirements_cpu_only.txt
+index e0330536..a58e3d18 100644
+--- a/requirements_cpu_only.txt
++++ b/requirements_cpu_only.txt
+@@ -20,7 +20,7 @@ safetensors==0.4.*
+ scipy
+ sentencepiece
+ tensorboard
+-transformers==4.38.*
++transformers==4.39.*
+ tqdm
+ wandb
+ 
+diff --git a/requirements_cpu_only_noavx2.txt b/requirements_cpu_only_noavx2.txt
+index 41157d1b..b615f644 100644
+--- a/requirements_cpu_only_noavx2.txt
++++ b/requirements_cpu_only_noavx2.txt
+@@ -20,7 +20,7 @@ safetensors==0.4.*
+ scipy
+ sentencepiece
+ tensorboard
+-transformers==4.38.*
++transformers==4.39.*
+ tqdm
+ wandb
+ 
+diff --git a/requirements_noavx2.txt b/requirements_noavx2.txt
+index d8da3136..652cc638 100644
+--- a/requirements_noavx2.txt
++++ b/requirements_noavx2.txt
+@@ -22,7 +22,7 @@ safetensors==0.4.*
+ scipy
+ sentencepiece
+ tensorboard
+-transformers==4.38.*
++transformers==4.39.*
+ tqdm
+ wandb
+ 
+diff --git a/requirements_nowheels.txt b/requirements_nowheels.txt
+index 72507d1a..63b2956f 100644
+--- a/requirements_nowheels.txt
++++ b/requirements_nowheels.txt
+@@ -20,7 +20,7 @@ safetensors==0.4.*
+ scipy
+ sentencepiece
+ tensorboard
+-transformers==4.38.*
++transformers==4.39.*
+ tqdm
+ wandb
+ 
+-- 
+2.56.0.windows.3
+

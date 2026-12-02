@@ -1,16 +1,21 @@
 # heretic
 
-Heretic public repository and associated technical history.
+Heretic, his tool for removing refusals from language models.
 
-- Repository: https://github.com/p-e-w/heretic (archived as of 2026-12-01/02; created 2025-09-21; license AGPL-3.0)
-- Git history: 243 commits on the default branch, 2025-09-21 to 2026-11-28; 7 tags; 386 refs preserved (all branches, tags and pull-request heads)
+- On GitHub: https://github.com/p-e-w/heretic (archived when saved on 2026-12-01; created 2025-09-21; license AGPL-3.0)
+- Code history: [heretic.bundle](heretic.bundle), every branch, tag and pull request; 243 commits on the main branch from 2025-09-21 to 2026-11-28. Restore it with `git clone --mirror heretic.bundle`.
+- [His commits](his-commits.md), newest first, each linked to GitHub
 - Last commit: `2026-11-28T16:02:25+05:30 cd315cb Update README.md (#602)`
-- Last commit authored by Weidmann: `2026-11-28T16:02:25+05:30 cd315cb Update README.md (#602)`
-- GitHub records captured: 545 issues and PRs, 2639 issue comments, 305 PRs, 7 releases, 14 discussions, plus reviews, events and edit histories
-- Evidence copy: `archives/git-mirrors/bundles/github/p-e-w/heretic/20261201T231243Z.bundle` (git bundle, SHA-256 `f119a9fab4549adc1438cea8218df8cb2d384b4088ecf502f07f18c86ab93525`, retrieved 2026-12-01T23:12:49Z)
-  Restore with `git clone --mirror <bundle> heretic.git`.
-- Codeberg mirror (https://codeberg.org/p-e-w/heretic): `archives/git-mirrors/bundles/codeberg/p-e-w/heretic/20261201T231243Z.bundle` (SHA-256 `6b248e76589e9e9ebb480622f9b6f4a7d28c143df9cdb8ff85cbf248a2b05040`)
-- Software Heritage: archived independently, latest visit 2026-11-30 (before this acquisition)
-- Revision chronologies for #401, #601 and discussion #330: [analysis/acquisition-2026-12-02/edit-history](../../analysis/acquisition-2026-12-02/edit-history/)
-
-Dossier sections: see [the original documents](../../originals/README.md).
+- On GitHub when saved: 545 issues and pull requests, 2639 issue comments, 7 releases, 14 discussions
+- [His posts in Heretic's issues, pull requests and discussions](../../evidence/primary-statements/github/heretic.md)
+- Key posts: [#330 resilient infrastructure](../../evidence/primary-statements/S04.md), [#401 July announcement](../../evidence/primary-statements/S05.md), [#601 farewell](../../evidence/primary-statements/S10.md)
+- Codeberg mirror (announced May 21): [codeberg-mirror.bundle](codeberg-mirror.bundle)
+- Independently archived at Software Heritage (latest visit 2026-11-30, before this investigation)
+- Releases:
+  - v1.0.1: 2025-11-16
+  - v1.1.0: 2025-12-10
+  - v1.2.0: 2026-02-14
+  - v1.3.0: 2026-05-05
+  - v1.4.0: 2026-06-14
+  - v2.0.0: 2026-11-01
+  - v2.1.0: 2026-11-08

@@ -1,0 +1,35 @@
+From b5d0d04827a97f315292e699154e84878963c598 Mon Sep 17 00:00:00 2001
+From: Philipp Emanuel Weidmann <pew@worldwidemann.com>
+Date: Mon, 29 Jul 2024 09:05:52 +0530
+Subject: [PATCH] Get rid of unnecessary type annotations
+
+Interesting that Clippy doesn't catch this
+---
+ mistralrs-core/src/sampler.rs | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+
+diff --git a/mistralrs-core/src/sampler.rs b/mistralrs-core/src/sampler.rs
+index fe0e61ec..f30820be 100644
+--- a/mistralrs-core/src/sampler.rs
++++ b/mistralrs-core/src/sampler.rs
+@@ -83,7 +83,7 @@ impl DrySamplingParams {
+                 SEQUENCE_BREAKERS
+                     .map(|x| x.to_string())
+                     .into_iter()
+-                    .collect::<Vec<_>>(),
++                    .collect(),
+             ),
+             multiplier,
+         })
+@@ -99,7 +99,7 @@ impl Default for DrySamplingParams {
+             sequence_breakers: SEQUENCE_BREAKERS
+                 .map(|x| x.to_string())
+                 .into_iter()
+-                .collect::<Vec<_>>(),
++                .collect(),
+         }
+     }
+ }
+-- 
+2.56.0.windows.3
+

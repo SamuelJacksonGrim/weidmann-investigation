@@ -1,22 +1,18 @@
-# Evidence reference index
+# Evidence
 
-Source links organized by subject; source category is not a conclusion about reliability.
+Sources from the original documents, sorted by kind. Every source has a page with what it says, its links, and its weight for the investigation. His own words are reproduced in full; other people's writing is summarized and linked, never copied, and private individuals are not named.
 
-- [Primary statements](primary-statements/README.md) — 6 URLs
-- [Legal correspondence](legal-correspondence/README.md) — 1 URLs
-- [Interviews](interviews/README.md) — 5 URLs
-- [Collaborator testimony](collaborator-testimony/README.md) — 2 URLs
-- [Police records and public procedures](police-records/README.md) — 1 URLs
-- [News coverage](news-coverage/README.md) — 13 URLs
-- [Repository and research records](repository-records/README.md) — 18 URLs
-- [Infrastructure records](infrastructure-records/README.md) — 3 URLs
-- [Historical precedents](historical-precedents/README.md) — 2 URLs
-- [Screenshots](screenshots/README.md) — 0 URLs
-- [Institutional research and policy records](institutional-research/README.md) — 5 URLs
-- [Original publication](publication/README.md) — 1 URLs
+- [Primary statements](primary-statements/README.md): 6 sources
+- [Legal correspondence](legal-correspondence/README.md): 1 sources
+- [Interviews](interviews/README.md): 5 sources
+- [Collaborator testimony](collaborator-testimony/README.md): 2 sources
+- [Police records and public procedures](police-records/README.md): 1 sources
+- [News coverage](news-coverage/README.md): 13 sources
+- [Repository and research records](repository-records/README.md): 18 sources
+- [Infrastructure records](infrastructure-records/README.md): 3 sources
+- [Historical precedents](historical-precedents/README.md): 2 sources
+- [Screenshots](screenshots/README.md): 0 sources
+- [Institutional research and policy records](institutional-research/README.md): 5 sources
+- [Original publication](publication/README.md): 1 sources
 
-Each category page lists what the 2026-12-01/02 acquisition preserved for its sources: when it was retrieved, the
-type of copy (live page, third-party Wayback copy, browser text, GitHub API data, git history) and its SHA-256.
-The captured files are kept in a local preservation archive, not in this repository; the full list with hashes is
-[verification/external-captures.csv](../verification/external-captures.csv). Not captured: the Financial Times article
-text (paywall), the Matrix room history, and the Reddit user page.
+Also: [his own posts on GitHub](primary-statements/github/README.md), [his code and models](../repositories/README.md), [analysis](../analysis/README.md), [all sources in one table](../verification/source-index.md).

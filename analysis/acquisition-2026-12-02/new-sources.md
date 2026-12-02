@@ -1,6 +1,6 @@
 # Relevant public sources found in the captures, not in the register
 
-Generated 2026-12-02T01:12:21Z. Candidates for the register; relevance is for Raphael to judge.
+Generated 2026-12-02T01:50:18Z. Candidates for the register; relevance is for Raphael to judge.
 
 ## His own posts in heretic/lophius and elsewhere, 2026-04-22 onward, not already listed
 
@@ -87,4 +87,4 @@ See [external-threads.md](external-threads.md) for the 66 fetched threads.
 
 ## His own sites
 
-- worldwidemann.com (27 pages) and heretic-project.org (5 pages), captured live; archive paths in [external-captures.csv](../../verification/external-captures.csv)
+- worldwidemann.com (27 pages) and heretic-project.org (5 pages), captured live; preserved as text in [repository records](../../evidence/repository-records/README.md)

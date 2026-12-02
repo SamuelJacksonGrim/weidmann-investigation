@@ -1,0 +1,146 @@
+From 85f1da07ec54512728bfb0d3e01423c174bff9d3 Mon Sep 17 00:00:00 2001
+From: Philipp Emanuel Weidmann <pew@worldwidemann.com>
+Date: Tue, 12 Mar 2024 09:35:01 +0530
+Subject: [PATCH] Add `dry_range` parameter
+
+---
+ extensions/openai/typing.py | 1 +
+ modules/loaders.py          | 3 +++
+ modules/presets.py          | 1 +
+ modules/sampler_hijack.py   | 8 +++++++-
+ modules/text_generation.py  | 2 +-
+ modules/ui.py               | 1 +
+ modules/ui_parameters.py    | 1 +
+ 7 files changed, 15 insertions(+), 2 deletions(-)
+
+diff --git a/extensions/openai/typing.py b/extensions/openai/typing.py
+index fbc44ba7..e5509afc 100644
+--- a/extensions/openai/typing.py
++++ b/extensions/openai/typing.py
+@@ -26,6 +26,7 @@ class GenerationOptions(BaseModel):
+     dry_multiplier: float = 0
+     dry_base: float = 1.75
+     dry_sequence_breakers: str = '["\\n", ":", "\\"", "*"]'
++    dry_range: int = 0
+     guidance_scale: float = 1
+     negative_prompt: str = ''
+     penalty_alpha: float = 0
+diff --git a/modules/loaders.py b/modules/loaders.py
+index 99a6ffc1..bef8a267 100644
+--- a/modules/loaders.py
++++ b/modules/loaders.py
+@@ -181,6 +181,7 @@ def transformers_samplers():
+         'dry_multiplier',
+         'dry_base',
+         'dry_sequence_breakers',
++        'dry_range',
+         'tfs',
+         'top_a',
+         'repetition_penalty',
+@@ -262,6 +263,7 @@ loaders_samplers = {
+         'dry_multiplier',
+         'dry_base',
+         'dry_sequence_breakers',
++        'dry_range',
+         'tfs',
+         'top_a',
+         'repetition_penalty',
+@@ -325,6 +327,7 @@ loaders_samplers = {
+         'dry_multiplier',
+         'dry_base',
+         'dry_sequence_breakers',
++        'dry_range',
+         'tfs',
+         'top_a',
+         'repetition_penalty',
+diff --git a/modules/presets.py b/modules/presets.py
+index 2f15dfe7..e673095d 100644
+--- a/modules/presets.py
++++ b/modules/presets.py
+@@ -36,6 +36,7 @@ def default_preset():
+         'dry_multiplier': 0,
+         'dry_base': 1.75,
+         'dry_sequence_breakers': '["\\n", ":", "\\"", "*"]',
++        'dry_range': 0,
+         'guidance_scale': 1,
+         'penalty_alpha': 0,
+         'mirostat_mode': 0,
+diff --git a/modules/sampler_hijack.py b/modules/sampler_hijack.py
+index 12ab37e1..5a844023 100644
+--- a/modules/sampler_hijack.py
++++ b/modules/sampler_hijack.py
+@@ -222,13 +222,17 @@ class TopALogitsWarper(LogitsWarper):
+ 
+ 
+ class DRYLogitsWarper(LogitsWarper):
+-    def __init__(self, allowed_length: int, multiplier: float, base: float, sequence_breakers: set[int]):
++    def __init__(self, allowed_length: int, multiplier: float, base: float, sequence_breakers: set[int], _range: int):
+         self.allowed_length = allowed_length
+         self.multiplier = multiplier
+         self.base = base
+         self.sequence_breakers = sequence_breakers
++        self._range = _range
+ 
+     def __call__(self, input_ids: torch.LongTensor, scores: torch.FloatTensor) -> torch.FloatTensor:
++        if self._range > 0:
++            input_ids = input_ids[:, -self._range:]
++
+         for input_ids_row, scores_row in zip(input_ids, scores):
+             # Raw integer must be extracted here to check for set membership.
+             last_token = input_ids_row[-1].item()
+@@ -428,6 +432,7 @@ def get_logits_warper_patch(self, generation_config):
+                 multiplier=generation_config.dry_multiplier,
+                 base=generation_config.dry_base,
+                 sequence_breakers=sequence_breakers,
++                _range=generation_config.dry_range,
+             )
+         )
+ 
+@@ -561,6 +566,7 @@ def generation_config_init_patch(self, **kwargs):
+     self.dry_multiplier = kwargs.pop("dry_multiplier", 0.0)
+     self.dry_base = kwargs.pop("dry_base", 1.75)
+     self.dry_sequence_breakers = kwargs.pop("dry_sequence_breakers", '["\\n", ":", "\\"", "*"]')
++    self.dry_range = kwargs.pop("dry_range", 0)
+     self.mirostat_mode = kwargs.pop("mirostat_mode", 0)
+     self.mirostat_eta = kwargs.pop("mirostat_eta", 0.1)
+     self.mirostat_tau = kwargs.pop("mirostat_tau", 5)
+diff --git a/modules/text_generation.py b/modules/text_generation.py
+index ca75bd6c..78ac91f2 100644
+--- a/modules/text_generation.py
++++ b/modules/text_generation.py
+@@ -287,7 +287,7 @@ def get_reply_from_output_ids(output_ids, state=None, starting_from=0):
+ 
+ def generate_reply_HF(question, original_question, seed, state, stopping_strings=None, is_chat=False):
+     generate_params = {}
+-    for k in ['max_new_tokens', 'temperature', 'temperature_last', 'dynamic_temperature', 'dynatemp_low', 'dynatemp_high', 'dynatemp_exponent', 'smoothing_factor', 'smoothing_curve', 'top_p', 'min_p', 'top_k', 'repetition_penalty', 'presence_penalty', 'frequency_penalty', 'repetition_penalty_range', 'typical_p', 'tfs', 'top_a', 'dry_allowed_length', 'dry_multiplier', 'dry_base', 'dry_sequence_breakers', 'guidance_scale', 'penalty_alpha', 'mirostat_mode', 'mirostat_tau', 'mirostat_eta', 'do_sample', 'encoder_repetition_penalty', 'no_repeat_ngram_size', 'min_length', 'num_beams', 'length_penalty', 'early_stopping']:
++    for k in ['max_new_tokens', 'temperature', 'temperature_last', 'dynamic_temperature', 'dynatemp_low', 'dynatemp_high', 'dynatemp_exponent', 'smoothing_factor', 'smoothing_curve', 'top_p', 'min_p', 'top_k', 'repetition_penalty', 'presence_penalty', 'frequency_penalty', 'repetition_penalty_range', 'typical_p', 'tfs', 'top_a', 'dry_allowed_length', 'dry_multiplier', 'dry_base', 'dry_sequence_breakers', 'dry_range', 'guidance_scale', 'penalty_alpha', 'mirostat_mode', 'mirostat_tau', 'mirostat_eta', 'do_sample', 'encoder_repetition_penalty', 'no_repeat_ngram_size', 'min_length', 'num_beams', 'length_penalty', 'early_stopping']:
+         if k in state:
+             generate_params[k] = state[k]
+ 
+diff --git a/modules/ui.py b/modules/ui.py
+index 667f2b86..f210b520 100644
+--- a/modules/ui.py
++++ b/modules/ui.py
+@@ -137,6 +137,7 @@ def list_interface_input_elements():
+         'dry_multiplier',
+         'dry_base',
+         'dry_sequence_breakers',
++        'dry_range',
+         'repetition_penalty',
+         'presence_penalty',
+         'frequency_penalty',
+diff --git a/modules/ui_parameters.py b/modules/ui_parameters.py
+index 6e6d26e0..a7e4edfc 100644
+--- a/modules/ui_parameters.py
++++ b/modules/ui_parameters.py
+@@ -45,6 +45,7 @@ def create_ui(default_preset):
+                             shared.gradio['dry_multiplier'] = gr.Slider(0, 5, value=generate_params['dry_multiplier'], step=0.01, label='dry_multiplier')
+                             shared.gradio['dry_base'] = gr.Slider(1, 4, value=generate_params['dry_base'], step=0.01, label='dry_base')
+                             shared.gradio['dry_sequence_breakers'] = gr.Textbox(value=generate_params['dry_sequence_breakers'], label='dry_sequence_breakers')
++                            shared.gradio['dry_range'] = gr.Slider(0, 4096, value=generate_params['dry_range'], step=64, label='dry_range')
+ 
+                         with gr.Column():
+                             shared.gradio['guidance_scale'] = gr.Slider(-0.5, 2.5, step=0.05, value=generate_params['guidance_scale'], label='guidance_scale', info='For CFG. 1.5 is a good value.')
+-- 
+2.56.0.windows.3
+

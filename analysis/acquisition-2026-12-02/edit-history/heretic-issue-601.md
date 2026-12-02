@@ -1,12 +1,12 @@
 # Revision chronology: heretic issue #601
 
-Generated 2026-12-02T01:12:05Z from captured evidence (run 20261201T231243Z); no live requests.
+Generated 2026-12-02T01:49:56Z from captured evidence (run 20261201T231243Z); no live requests.
 Cut-off for before/after: 2026-11-28.
 
 Sources:
-- `archives/github-metadata/p-e-w/heretic/20261201T231243Z/edit_history.json` (sha256 `a7b4c36da04049fe…`)
-- `archives/github-metadata/p-e-w/heretic/20261201T231243Z/issues.json` (sha256 `4df0b26d515cf46f…`)
-- `archives/github-metadata/p-e-w/heretic/20261201T231243Z/issue_comments.json` (sha256 `2468247a4896fdc4…`)
+- GitHub API data `edit_history.json`, saved 2026-12-01
+- GitHub API data `issues.json`, saved 2026-12-01
+- GitHub API data `issue_comments.json`, saved 2026-12-01
 
 Thread items: 1; with recorded edits: 0.
 

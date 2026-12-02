@@ -1,0 +1,26 @@
+From c68b3c89bec6ea232d2a3301158cd946db7b7d88 Mon Sep 17 00:00:00 2001
+From: Philipp Emanuel Weidmann <pew@worldwidemann.com>
+Date: Mon, 29 Jul 2024 09:18:01 +0530
+Subject: [PATCH] Make default sequence breakers private
+
+No need to leak this as it's not used elsewhere
+---
+ mistralrs-core/src/sampler.rs | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/mistralrs-core/src/sampler.rs b/mistralrs-core/src/sampler.rs
+index b6427d21..11f4aece 100644
+--- a/mistralrs-core/src/sampler.rs
++++ b/mistralrs-core/src/sampler.rs
+@@ -16,7 +16,7 @@ use rayon::iter::{IndexedParallelIterator, IntoParallelRefIterator, ParallelIter
+ use serde::{Deserialize, Serialize};
+ use tokenizers::Tokenizer;
+ 
+-pub const SEQUENCE_BREAKERS: &[&str] = &["\n", ":", "\\", "*"];
++const SEQUENCE_BREAKERS: &[&str] = &["\n", ":", "\\", "*"];
+ 
+ #[derive(Clone, Debug)]
+ /// Stop sequences or ids.
+-- 
+2.56.0.windows.3
+

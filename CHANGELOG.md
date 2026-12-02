@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026-12-02 — Every source filed with its own page
+
+- One page per source (57) under evidence/<category>/, with summary, key lines, links, archived copy and weight;
+  category pages and the source index link to them.
+- His own material added: code history (git bundles), his commits, all his GitHub posts, his Reddit posts in the four
+  key threads, his Hugging Face model-card sections, his sites as text.
+- Other people's comments are summarized, not copied, and private individuals are not named.
+- Removed the SHA-256 checksum file, manifest and integrity script: the git history already shows any change. The
+  register consistency check is kept as scripts/check_registers.py.
+
 ## 2026-12-02 — External source acquisition recorded
 
 - Filled capture status for all 57 register sources and the evidence category pages; added

@@ -1,0 +1,28 @@
+From fc58c3b0ba0a37c02535798e9cd8b07cbdd17260 Mon Sep 17 00:00:00 2001
+From: Philipp Emanuel Weidmann <pew@worldwidemann.com>
+Date: Tue, 14 May 2024 17:20:08 +0530
+Subject: [PATCH] Bring parameter order in constructor in line with rest of
+ code
+
+---
+ modules/sampler_hijack.py | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/modules/sampler_hijack.py b/modules/sampler_hijack.py
+index bc54ba63..3fc363ff 100644
+--- a/modules/sampler_hijack.py
++++ b/modules/sampler_hijack.py
+@@ -223,9 +223,9 @@ class TopALogitsWarper(LogitsWarper):
+ 
+ class DRYLogitsProcessor(LogitsProcessor):
+     def __init__(self, multiplier: float, base: float, allowed_length: int, sequence_breakers: set[int], _range: int):
+-        self.allowed_length = allowed_length
+         self.multiplier = multiplier
+         self.base = base
++        self.allowed_length = allowed_length
+         self.sequence_breakers = sequence_breakers
+         self._range = _range
+ 
+-- 
+2.56.0.windows.3
+

@@ -12,25 +12,26 @@ Source: user-uploaded repository originals at commit `0fdb440e0c6e3c7137617aeef7
 
 The exact Git blob bytes were retrieved using the base64 representation and hashed. SHA-256 implementation checked against the standard abc test vector. No independent comparison with the Gist was performed. External links were indexed, not retrieved or archived. Earlier Gist retrieval was unavailable.
 
-## 2026-12-01/02: External source acquisition (Ember, with Raphael reviewing)
+## 2026-12-01/02: Source acquisition and filing
 
-Captured into a local preservation archive outside this repository; every file is listed with source URL, UTC
-retrieval time, SHA-256 and archive path in [external-captures.csv](external-captures.csv). Files were written once
-and set read-only. Integrity check after the final cleanup: every file matches its recorded SHA-256; all 35 git
-bundles pass `git bundle verify`; 0 problems.
+Done by Ember (Claude) for Samuel, with Raphael reviewing. Every source now has a page under `evidence/` with what it
+says, its links and its weight; [capture-log.csv](capture-log.csv) lists when each was saved and its archived copy.
 
-| What | How | Result |
+| What | How | Where it is now |
 | --- | --- | --- |
-| 33 own GitHub repositories + Codeberg Heretic mirror (+2 wikis) | `git clone --mirror`, frozen as `git bundle --all` | complete history, all branches, tags and PR heads |
-| 5 forks of other people's projects | only his own commits kept, as `git format-patch` files | 25 commits |
-| GitHub records for all 38 repositories | GitHub REST + GraphQL API | issues, comments, PRs, reviews, discussions, releases, events, edit histories |
-| 66 threads he took part in on other projects | GitHub API | whole threads |
-| 57 register sources | HTTP GET with an identifying user agent; Wayback copies where the live site refused | 49 live; thehawk.in and vault.fbi.gov via Wayback; FT not captured (paywall) |
-| 4 Reddit threads | third-party Wayback copies of old.reddit (May 21 – Jul 18 2026, full comment trees) and select-all text from a logged-in browser | captured |
-| arXiv papers (3) | abstract pages, PDFs, OAI-PMH metadata | captured |
-| Hugging Face (30 models, 1 dataset) | Hub API: cards, file lists, commit histories (no weights) | captured |
-| worldwidemann.com, heretic-project.org | HTTP GET, home page and linked pages | 27 + 5 pages |
+| His 32 own GitHub repositories and the Codeberg Heretic mirror | full git history, saved as git bundles | [repositories/](../repositories/README.md) |
+| His commits in 5 forks of other people's projects | his commits only, as patch files | [additional repositories](../repositories/additional-repositories/README.md) |
+| Everything he wrote on GitHub (4,173 posts, incl. 66 threads in other projects) | GitHub API | [his GitHub posts](../evidence/primary-statements/github/README.md) |
+| His posts in the four Reddit threads | read from independent Wayback copies (May 21 to Jul 18, 2026) | [primary statements](../evidence/primary-statements/README.md) |
+| His 30 Hugging Face models | his model-card sections and reproduction settings | [Hugging Face](../repositories/huggingface/README.md) |
+| His sites (worldwidemann.com, heretic-project.org) | page text | [repository records](../evidence/repository-records/README.md) |
+| News, interviews, reports, official pages | read, summarized, key lines quoted exactly (checked word for word), linked | each source's page |
 
-Independent copies requested 2026-12-02 (public): Software Heritage save requests for Lophius (archived), the Codeberg
-Heretic mirror and the p-e-w profile repository (accepted); Wayback captures of the two NPR station stories and the
-Heretic Grimoire blog post (captured). Wayback requests for the four Reddit threads saved only Reddit's login page.
+Not captured: the Financial Times article (paywall), the Matrix room history, his Reddit profile page.
+
+Other people: their comments on Reddit and GitHub are not copied and private individuals are not named. Home addresses
+and family members' names reported in the press are left out.
+
+Independent copies requested on 2026-12-02 (public): Software Heritage archived Lophius and accepted the Codeberg Heretic
+mirror and the p-e-w profile repository; the Wayback Machine saved the two NPR station stories and the Heretic Grimoire
+blog post.

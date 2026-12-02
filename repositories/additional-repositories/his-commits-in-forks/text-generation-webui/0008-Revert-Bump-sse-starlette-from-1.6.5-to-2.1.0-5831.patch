@@ -1,0 +1,136 @@
+From d8fd931524628ab06de33dd51f2e9d0a9582c18f Mon Sep 17 00:00:00 2001
+From: Philipp Emanuel Weidmann <pew@worldwidemann.com>
+Date: Thu, 18 Apr 2024 14:34:29 +0530
+Subject: [PATCH] Revert "Bump sse-starlette from 1.6.5 to 2.1.0 (#5831)"
+
+This reverts commit 597556cb77856fc5f43113f05a0524659df8238b.
+---
+ requirements.txt                 | 2 +-
+ requirements_amd.txt             | 2 +-
+ requirements_amd_noavx2.txt      | 2 +-
+ requirements_apple_intel.txt     | 2 +-
+ requirements_apple_silicon.txt   | 2 +-
+ requirements_cpu_only.txt        | 2 +-
+ requirements_cpu_only_noavx2.txt | 2 +-
+ requirements_noavx2.txt          | 2 +-
+ requirements_nowheels.txt        | 2 +-
+ 9 files changed, 9 insertions(+), 9 deletions(-)
+
+diff --git a/requirements.txt b/requirements.txt
+index 9583ff6a..1db9642a 100644
+--- a/requirements.txt
++++ b/requirements.txt
+@@ -30,7 +30,7 @@ wandb
+ # API
+ SpeechRecognition==3.10.0
+ flask_cloudflared==0.0.14
+-sse-starlette==2.1.0
++sse-starlette==1.6.5
+ tiktoken
+ 
+ # llama-cpp-python (CPU only, AVX2)
+diff --git a/requirements_amd.txt b/requirements_amd.txt
+index 4c8ab32f..0da9380a 100644
+--- a/requirements_amd.txt
++++ b/requirements_amd.txt
+@@ -28,7 +28,7 @@ wandb
+ # API
+ SpeechRecognition==3.10.0
+ flask_cloudflared==0.0.14
+-sse-starlette==2.1.0
++sse-starlette==1.6.5
+ tiktoken
+ 
+ # llama-cpp-python (CPU only, AVX2)
+diff --git a/requirements_amd_noavx2.txt b/requirements_amd_noavx2.txt
+index af77eb99..c296ea2a 100644
+--- a/requirements_amd_noavx2.txt
++++ b/requirements_amd_noavx2.txt
+@@ -28,7 +28,7 @@ wandb
+ # API
+ SpeechRecognition==3.10.0
+ flask_cloudflared==0.0.14
+-sse-starlette==2.1.0
++sse-starlette==1.6.5
+ tiktoken
+ 
+ # llama-cpp-python (CPU only, no AVX2)
+diff --git a/requirements_apple_intel.txt b/requirements_apple_intel.txt
+index a3df36d8..2f09e39f 100644
+--- a/requirements_apple_intel.txt
++++ b/requirements_apple_intel.txt
+@@ -28,7 +28,7 @@ wandb
+ # API
+ SpeechRecognition==3.10.0
+ flask_cloudflared==0.0.14
+-sse-starlette==2.1.0
++sse-starlette==1.6.5
+ tiktoken
+ 
+ # Mac wheels
+diff --git a/requirements_apple_silicon.txt b/requirements_apple_silicon.txt
+index 36c63344..44c3976d 100644
+--- a/requirements_apple_silicon.txt
++++ b/requirements_apple_silicon.txt
+@@ -28,7 +28,7 @@ wandb
+ # API
+ SpeechRecognition==3.10.0
+ flask_cloudflared==0.0.14
+-sse-starlette==2.1.0
++sse-starlette==1.6.5
+ tiktoken
+ 
+ # Mac wheels
+diff --git a/requirements_cpu_only.txt b/requirements_cpu_only.txt
+index f4b52b7c..4cdbd685 100644
+--- a/requirements_cpu_only.txt
++++ b/requirements_cpu_only.txt
+@@ -28,7 +28,7 @@ wandb
+ # API
+ SpeechRecognition==3.10.0
+ flask_cloudflared==0.0.14
+-sse-starlette==2.1.0
++sse-starlette==1.6.5
+ tiktoken
+ 
+ # llama-cpp-python (CPU only, AVX2)
+diff --git a/requirements_cpu_only_noavx2.txt b/requirements_cpu_only_noavx2.txt
+index ee70e141..6903ee5b 100644
+--- a/requirements_cpu_only_noavx2.txt
++++ b/requirements_cpu_only_noavx2.txt
+@@ -28,7 +28,7 @@ wandb
+ # API
+ SpeechRecognition==3.10.0
+ flask_cloudflared==0.0.14
+-sse-starlette==2.1.0
++sse-starlette==1.6.5
+ tiktoken
+ 
+ # llama-cpp-python (CPU only, no AVX2)
+diff --git a/requirements_noavx2.txt b/requirements_noavx2.txt
+index 5643d98b..a134179f 100644
+--- a/requirements_noavx2.txt
++++ b/requirements_noavx2.txt
+@@ -30,7 +30,7 @@ wandb
+ # API
+ SpeechRecognition==3.10.0
+ flask_cloudflared==0.0.14
+-sse-starlette==2.1.0
++sse-starlette==1.6.5
+ tiktoken
+ 
+ # llama-cpp-python (CPU only, no AVX2)
+diff --git a/requirements_nowheels.txt b/requirements_nowheels.txt
+index dddcf0c0..030f77a6 100644
+--- a/requirements_nowheels.txt
++++ b/requirements_nowheels.txt
+@@ -28,5 +28,5 @@ wandb
+ # API
+ SpeechRecognition==3.10.0
+ flask_cloudflared==0.0.14
+-sse-starlette==2.1.0
++sse-starlette==1.6.5
+ tiktoken
+-- 
+2.56.0.windows.3
+
