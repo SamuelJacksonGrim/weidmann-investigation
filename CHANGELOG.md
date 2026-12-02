@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-02 — Reader-facing navigation and coverage correction
+
+- Put the substantive chronology and acquisition findings on the front page with direct links to evidence.
+- Corrected source coverage: 57 indexed pages, 22 records with material in the repository, 33 summarized and linked, 2 not captured.
+- Filled the three key primary-statement source summaries. No change to original documents, captured material, or question statuses.
+- Clarified GitHub as the working record; no local scripts or manual hashes required for ordinary reading or contribution.
+
 ## 2026-12-02 — Every source filed with its own page
 
 - One page per source (57) under evidence/<category>/, with summary, key lines, links, archived copy and weight;

@@ -1,37 +1,63 @@
 # Weidmann investigation
 
-Public-source investigation of Philipp Emanuel Weidmann's professional chronology, reported threats, and circumstances of death.
+Public-source investigation into Philipp Emanuel Weidmann's professional circumstances, reported threats, and death in November 2026.
 
-**Status:** Preliminary. Original documents imported and indexed; all 57 cited sources acquired and filed (December 1–2, 2026). No finding of responsibility is established.
+**Status: Preliminary investigation.** This repository is the working record. Its purpose is to make the evidence, chronology, and remaining questions accessible without requiring a local archive or manual hashing.
 
-## Start here
+## Findings and chronology
+
+| Date (2026) | Documented event | Evidence |
+| --- | --- | --- |
+| May 21 | Weidmann publicly disclosed legal correspondence from Meta's representatives and reported removing affected model derivatives. | [S03](evidence/legal-correspondence/S03.md) |
+| May 22 | He described Heretic as under attack and outlined measures to protect the project's continuity. | [S04](evidence/primary-statements/S04.md) |
+| May 25 | He discussed increased press attention and the legal notice, while rejecting speculation about being targeted by the system or placed on lists. | [URL-017](evidence/primary-statements/URL-017.md) |
+| June 14 | He announced the Heretic Grimoire and discussed concerns about hostility toward local AI and centralized hosting. | [URL-028](evidence/primary-statements/URL-028.md) |
+| July 5 | He announced that circumstances outside his control would eventually prevent him from continuing software development. | [S05](evidence/primary-statements/S05.md) |
+| November 10 | WIRED reported that he withheld his location because of threats associated with Heretic. | [S09](evidence/interviews/S09.md) |
+| November 28 | He published his farewell, referring back to July, and archived Heretic. | [S10](evidence/primary-statements/S10.md), [S11](evidence/repository-records/S11.md) |
+| November 29–30 | His death and discovery were reported; early police reporting emphasized possible marital difficulties. | [News coverage](evidence/news-coverage/README.md) |
+
+His coauthor's [account of earlier private conversations](evidence/collaborator-testimony/S12.md) provides further context for the July announcement. The origins and consequences of the reported threats and the circumstances underlying that announcement remain unresolved. The public record warrants examining professional and personal circumstances together; it does not establish responsibility for his death.
+
+## New acquisition findings
+
+- The captured GitHub revision records show no recorded body edits to [the July announcement](analysis/acquisition-2026-12-02/edit-history/heretic-issue-401.md), [the farewell](analysis/acquisition-2026-12-02/edit-history/heretic-issue-601.md), or [the infrastructure discussion](analysis/acquisition-2026-12-02/edit-history/heretic-discussion-330.md). A May 26 discussion comment received a formatting change.
+- The acquisition identified 480 attributable statements and commits in the [April 22–July 5 window](analysis/acquisition-2026-12-02/coverage-2026-04-22_to_2026-07-05.md) and 694 in the [July 5–November 28 window](analysis/acquisition-2026-12-02/coverage-2026-07-05_to_2026-11-28.md). The windows overlap on July 5; these are coverage counts, not unique combined totals.
+
+## Read the investigation
 
 - [Investigative dossier](originals/01-INVESTIGATIVE-DOSSIER.md)
-- [Forensic questions](originals/02-FORENSIC-QUESTIONS.md)
-- [Professional chronology](originals/03-PROFESSIONAL-CHRONOLOGY.md)
-- [Original Gist publication](https://gist.github.com/SamuelJacksonGrim/55dcbb2156c94945a4b103f32ebb85ef)
+- [Professional chronology](analysis/chronology.md) · [Original expanded chronology](originals/03-PROFESSIONAL-CHRONOLOGY.md)
+- [Forensic questions](originals/02-FORENSIC-QUESTIONS.md) · [Live question index](investigation/question-index.md)
+- [Hypothesis assessment](analysis/hypothesis-matrix.md) · [Reporting discrepancies](analysis/reporting-discrepancies.md)
 
-## Working index
+## Browse sources and technical records
 
 | Area | Contents |
 | --- | --- |
-| [Evidence](evidence/README.md) | All 57 sources by kind; each has a page with what it says, key lines, links, an archived copy and its weight |
-| [His own words](evidence/primary-statements/README.md) | [Everything he wrote on GitHub](evidence/primary-statements/github/README.md), his Reddit posts in the four key threads, [his sites](evidence/repository-records/README.md) |
-| [Repositories](repositories/README.md) | [Heretic](repositories/heretic/README.md), [Lophius](repositories/lophius/README.md), his other repositories with full code history, [his Hugging Face models](repositories/huggingface/README.md) |
-| [Analysis](analysis/README.md) | [Timeline](analysis/chronology.md), [hypotheses](analysis/hypothesis-matrix.md), [reporting comparisons](analysis/reporting-discrepancies.md), [statements index and revision histories](analysis/acquisition-2026-12-02/statements-index.md) |
-| [Investigation](investigation/README.md) | [149 numbered questions](investigation/question-index.md), [research log](investigation/research-log.md) |
-| [Verification](verification/README.md) | [Source index](verification/source-index.md), [capture log](verification/capture-log.csv), [retrieval log](verification/retrieval-log.md) |
-| [Scripts](scripts/README.md) | Register check, question status report |
+| [Evidence](evidence/README.md) | 57 individually indexed source pages |
+| [Primary statements](evidence/primary-statements/README.md) | Firsthand announcements, captured GitHub and Reddit contributions |
+| [Repositories](repositories/README.md) | Code history, Heretic, Lophius and model-card records |
+| [Analysis](analysis/README.md) | Chronology, acquisition findings, revision histories and coverage |
+| [Investigation](investigation/README.md) | 149 numbered questions and research log |
+| [Source index](verification/source-index.md) | Source-by-source navigation |
+| [Capture log](verification/capture-log.csv) | Retrieval and archive references |
+| [Original Gist](https://gist.github.com/SamuelJacksonGrim/55dcbb2156c94945a4b103f32ebb85ef) | Original public publication |
 
-## Current question status
+## Current coverage
 
-- Open: 139
-- Partially established: 1
-- Unknown: 3
-- Partial: 6
+| Register | Status |
+| --- | --- |
+| Source pages | 57 |
+| Material in repository | 22 source records |
+| Summarized and linked | 33 source records |
+| Not captured | 2 source records: original FT article and Reddit profile |
+| Numbered questions | 149: 139 open, 7 partially established/partial, 3 unknown |
 
-## Evidence standards
+Matrix history and original official forensic records remain outstanding. See [acquisition limitations](analysis/acquisition-2026-12-02/acquisition-status-classes.md) and the [retrieval log](verification/retrieval-log.md).
 
-The three original files are preserved unchanged; any change to any file shows in the git history. A source page reports what the source says, not that it is true. His own words are reproduced in full. Other people's writing is summarized and linked, never copied, and private individuals are not named. Private addresses, contact details and family members' names are left out, as are unverified accusations. Official records (police, post-mortem) are not public and remain outstanding; restricted records should be handled by authorized investigators.
+## Working method
+
+GitHub is the authoritative working investigation. Keep the original documents unchanged; update findings, question statuses, and evidence pages in place with source links. Git history handles document revisions. No local scripts or manual checksums are required to read or contribute. Large or non-redistributable captures may be retained separately; public summaries must identify their sources. Avoid private personal information and unverified accusations. Restricted records should be handled through authorized channels.
 
 [Changelog](CHANGELOG.md)
